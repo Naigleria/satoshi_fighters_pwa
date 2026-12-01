@@ -1,0 +1,942 @@
+{
+  "supabaseErrors": {
+    "invalidCredentials": "Email o contraseña incorrectos",
+    "emailNotConfirmed": "Debes confirmar tu correo antes de iniciar sesión",
+    "userAlreadyRegistered": "Este correo ya está registrado",
+    "passwordTooShort": "La contraseña debe tener al menos 6 caracteres",
+    "tokenExpired": "El enlace ha expirado o no es válido. Solicita uno nuevo",
+    "emailRateLimit": "Se han enviado demasiados correos. Espera un momento antes de intentarlo de nuevo",
+    "rateLimitCooldown": "Por seguridad, espera un momento antes de intentarlo de nuevo",
+    "signupDisabled": "Los nuevos registros están deshabilitados actualmente",
+    "samePassword": "La nueva contraseña debe ser diferente a la actual",
+    "networkError": "Error de conexión. Revisa tu internet e intenta de nuevo"
+  },
+  "common": {
+    "email": "Correo electrónico",
+    "password": "Contraseña",
+    "repeatPassword": "Repetir contraseña",
+    "login": "Iniciar sesión",
+    "cancel": "Cancelar",
+    "resend": "Reenviar",
+    "resendIn": "Reenviar en {seconds}s"
+  },
+  "statsBar": {
+    "level": "Nivel",
+    "class": "Clase",
+    "stamina": "Aguante",
+    "tokens": "Fichas",
+    "satoshi": "Satoshi",
+    "bank": "El Banco"
+  },
+  "navTabs": {
+    "theArena": "La Arena",
+    "character": "Mi Personaje",
+    "recentBattles": "Batallas Recientes",
+    "bank": "El Banco",
+    "settings": "Configuración"
+  },
+  "login": {
+    "title": "Inicia sesión en tu cuenta",
+    "emailPlaceholder": "nombre{'@'}empresa.com",
+    "rememberMe": "Recuérdame",
+    "forgotPassword": "¿Olvidaste tu contraseña?",
+    "noAccount": "¿No tienes una cuenta?",
+    "createAccount": "Crear cuenta",
+    "noConfirmEmail": "¿No recibiste el correo de confirmación?",
+    "resendEmail": "Reenviar correo",
+    "resendModal": {
+      "title": "Reenviar correo de confirmación",
+      "description": "Ingresa tu email y te enviaremos el correo de confirmación nuevamente.",
+      "emailPlaceholder": "tu{'@'}email.com"
+    },
+    "validation": {
+      "emailRequired": "El email es requerido",
+      "emailInvalid": "Debe ser un email válido",
+      "passwordRequired": "La contraseña es requerida",
+      "passwordMin": "Mínimo 6 caracteres"
+    },
+    "toast": {
+      "enterEmail": "Ingresa tu email",
+      "emailResent": "Correo reenviado, revisa tu bandeja de entrada"
+    },
+    "loading": "Iniciando sesión...",
+    "resendingEmail": "Reenviando correo..."
+  },
+  "signup": {
+    "title": "Crea una cuenta",
+    "username": "Nombre de usuario",
+    "usernamePlaceholder": "Ingresa tu nombre de usuario",
+    "emailPlaceholder": "Ingresa tu correo",
+    "agreedToTerms": "Acepto todos los términos en",
+    "termsOfService": "Términos de Servicio",
+    "createAccount": "Crear cuenta",
+    "alreadyHaveAccount": "¿Ya tienes una cuenta?",
+    "validation": {
+      "usernameRequired": "El username es requerido",
+      "usernameMin": "Mínimo 3 caracteres",
+      "emailRequired": "El email es requerido",
+      "emailInvalid": "Debe ser un email válido",
+      "passwordRequired": "La contraseña es requerida",
+      "passwordMin": "Mínimo 6 caracteres",
+      "repeatPasswordRequired": "Repite la contraseña",
+      "passwordsMustMatch": "Las contraseñas no coinciden"
+    },
+    "toast": {
+      "agreeToTerms": "Debes aceptar los términos",
+      "checkEmail": "Revisa tu correo para confirmar tu cuenta"
+    },
+    "loading": "Creando cuenta..."
+  },
+  "authCallback": {
+    "welcome": "¡Bienvenido/a {email}! Ya puedes iniciar sesión.",
+    "error": "Error al procesar el enlace. Intenta de nuevo."
+  },
+  "restorePassword": {
+    "title": "Restaurar contraseña",
+    "forgotTitle": "¿Olvidaste tu contraseña?",
+    "description": "Ingresa tu email y te enviaremos un enlace para restablecerla.",
+    "sendLink": "Enviar enlace",
+    "loadingSendLink": "Enviando correo...",
+    "loadingUpdate": "Actualizando contraseña...",
+    "emailSentTitle": "Revisa tu correo",
+    "emailSentDescription": "Te enviamos un enlace para restablecer tu contraseña. Haz clic en él para continuar.",
+    "backToLogin": "Volver al inicio de sesión",
+    "newPasswordTitle": "Establecer nueva contraseña",
+    "restore": "Restaurar contraseña",
+    "alreadyHaveAccount": "¿Ya tienes una cuenta?",
+    "validation": {
+      "emailRequired": "El email es requerido",
+      "emailInvalid": "Debe ser un email válido",
+      "passwordRequired": "La contraseña es requerida",
+      "passwordMin": "Mínimo 6 caracteres",
+      "repeatPasswordRequired": "Repite la contraseña",
+      "passwordsMustMatch": "Las contraseñas no coinciden"
+    },
+    "toast": {
+      "passwordUpdated": "Contraseña actualizada correctamente"
+    }
+  },
+  "myCharacter": {
+    "title": "Mi Personaje",
+    "loadingData": "Cargando datos...",
+    "firstSectionDescription": "Aumenta tu ataque y defensa para poder desafiar a jugadores más fuertes. Puedes retirar tus ganancias una vez que alcances 10,000 satoshi (una vez al día).",
+    "secondSectionDescription": "Ingresa tu dirección de bitcoin a continuación para realizar retiros. Si no tienes una dirección de bitcoin, puedes obtener una aquí.",
+    "bitcoinAddress": "Dirección de Bitcoin",
+    "save": "Guardar",
+    "myStats": "Mis Estadísticas",
+    "username": "Nombre de usuario",
+    "class": "Clase",
+    "choose": "Elegir",
+    "level": "Nivel",
+    "battlesProgress": "{current}/{total} batallas para subir de nivel",
+    "stamina": "Aguante",
+    "getMoreStamina": "¡Obtén más aguante!",
+    "getMoreTokens": "¡Obtén más tokens!",
+    "upgradeAttack": "¡Mejorar ataque!",
+    "upgradeDefense": "¡Mejorar defensa!",
+    "tokens": "Fichas",
+    "attack": "Ataque",
+    "defense": "Defensa",
+    "battleStats": "Estadísticas de Batalla",
+    "won": "Ganadas",
+    "lost": "Perdidas",
+    "safetyTime": "Tiempo de seguridad",
+    "satoshi": "Satoshi",
+    "upgrade": "Mejorar",
+    "withdraw": "Retirar",
+    "moreTokensIn": "Más fichas en {minutes}m",
+    "tooltips": {
+      "stamina": "El aguante se consume cada vez que combates en el área de Entrenamiento de la sección Arena. Puedes recuperarlos al instante viendo un breve anuncio.",
+      "tokens": "Las fichas se consumen cada vez que combates a otros jugadores en la sección Arena. Puedes recuperarlas al instante viendo un breve anuncio.",
+      "attack": "El ataque determina tu probabilidad de ganar un combate. Si tu ataque supera la defensa del rival, tienes ventaja — cuanto mayor sea la diferencia, mayor será tu probabilidad de ganar la batalla.",
+      "defense": "La defensa reduce la ventaja del atacante en combate. Cuanto mayor sea tu defensa, más difícil será para los rivales superarte — incluso un atacante fuerte tendrá menos probabilidades de ganar si la diferencia es pequeña."
+    }
+  },
+  "staminaAd": {
+    "success": "¡+1 Aguante! ¡Sigue luchando!",
+    "errors": {
+      "staminaFull": "¡Tu aguante ya está al máximo!",
+      "cooldown": "Solo puedes obtener aguante cada {minutes} minutos.",
+      "prepareFailed": "No se pudo iniciar el anuncio. Inténtalo de nuevo.",
+      "adUnavailable": "No hay anuncios disponibles ahora mismo. Inténtalo de nuevo en unos minutos.",
+      "claimFailed": "No se pudo reclamar tu recompensa. Inténtalo de nuevo."
+    }
+  },
+  "chooseClassModal": {
+    "title": "Elegir Clase",
+    "description": "Elige qué clase de personaje quieres ser. Cambiar de clase costará algo de satoshi, ¡así que decide con cuidado!",
+    "className": "Nombre de Clase",
+    "bonus": "Bono",
+    "cost": "Costo",
+    "chooseClass": "Elegir Clase",
+    "switch": "Cambiar",
+    "alreadyPurchased": "Ya adquirido",
+    "notEnoughSatoshi": "¡Satoshi insuficiente!",
+    "free": "Gratis",
+    "close": "Cerrar",
+    "warrior": "Guerrero",
+    "paladin": "Paladín",
+    "merchant": "Mercader",
+    "guardian": "Guardián",
+    "berserker": "Berserker",
+    "thief": "Ladrón",
+    "bonusWarrior": "+25% Ataque\n60s Temporizador Defensa",
+    "bonusPaladin": "+25% Defensa\n300s Temporizador Defensa",
+    "bonusMerchant": "+25% Satoshi\n60s Temporizador Defensa",
+    "bonusGuardian": "+75% Defensa\n-50% Ataque\n1200s Temporizador Defensa",
+    "bonusBerserker": "+50% Ataque\n-50% Defensa\n60s Temporizador Defensa",
+    "bonusThief": "+25% Ataque\n+25% Satoshi\n-50% Defensa\n60s Temporizador Defensa"
+  },
+  "theArena": {
+    "title": "La Arena",
+    "p1-1": "Elige un jugador para luchar a continuación. Cada pelea cuesta 1 ficha, ¡así que elige a tu oponente con cuidado! Si te quedas sin fichas, visita la ",
+    "characterPage": "página de personaje",
+    "p1-2": " para recuperar tus fichas. Puedes recuperar fichas una vez cada 30 minutos.",
+    "p2-1": "También ten cuidado con quién te enfrenta, porque pueden vengarse de ti en la ",
+    "recentBattlesPage": "página de batallas recientes",
+    "p2-2": " página!",
+    "notEnoughtEnemies?": "¿No hay suficientes enemigos?",
+    "searchForMoreEnemies": "Buscar más enemigos",
+    "name": "Nombre",
+    "winChance": "Chance de ganar",
+    "rewardSatoshi": "Premio (Satoshi)",
+    "action": "Acción",
+    "fight": "Luchar",
+    "training": "Entrenamiento",
+    "trainingp1-1": "Puedes luchar contra cualquiera de estos entrenadores a continuación para ganar más satoshi. Cada pelea cuesta 1 aguante, visita la ",
+    "trainingp1-2": " para recuperar tu aguante. Puedes recuperar aguante una vez cada 15 minutos.",
+    "trainingDummy": "Muñeco de Entrenamiento",
+    "villageIdiot": "Idiota del Pueblo",
+    "amateurSwordman": "Espadachín Amateur",
+    "theBlackKnight": "El Caballero Negro"
+  },
+  "bank": {
+    "title": "El Banco",
+    "p1-1": "Puedes depositar tu satoshi aquí para su custodia. El banco mantendrá tu satoshi seguro de ser robado por otros jugadores en PVP, puedes retirar y depositar tu satoshi en cualquier momento.",
+    "bankLimit": "Límite del banco:",
+    "bankAccount": "Cuenta bancaria:",
+    "quickActions": "Acciones rápidas",
+    "depositMax": "Depositar máximo",
+    "withdrawMax": "Retirar máximo",
+    "deposit": "Depositar",
+    "withdraw": "Retirar",
+    "amount": "Cantidad",
+    "validation": {
+      "amountRequired": "La cantidad es requerida",
+      "amountPositive": "Debe ser mayor que 0",
+      "amountInteger": "Debe ser un número entero",
+      "depositExceedsWallet": "Supera tu saldo de billetera",
+      "withdrawExceedsBank": "Supera tu saldo en el banco"
+    }
+  },
+  "recentBattles": {
+    "title": "Batallas Recientes",
+    "p1-1": "Tus batallas más recientes se muestran aquí. Puedes vengarte de cualquier oponente que te haya enfrentado en las últimas 24 horas, pero ten cuidado porque ellos también pueden vengarse de ti. Si quieres evitar ser vengado, asegúrate de mantener algo de tu satoshi en el banco.",
+    "yourAttacks": "Tus ataques",
+    "date": "Fecha",
+    "name": "Nombre",
+    "satoshi": "Satoshi",
+    "result": "Resultado",
+    "attacksByOthers": "Ataques de otros",
+    "action": "Acción",
+    "lost": "Perdido",
+    "won": "Ganado",
+    "fight": "Luchar"
+  },
+  "settings": {
+    "title": "Configuración",
+    "changePassword": "Cambiar contraseña",
+    "darkMode": "Modo oscuro",
+    "changePasswordModal": {
+      "title": "Cambiar contraseña",
+      "description": "Ingresa y confirma tu nueva contraseña.",
+      "newPassword": "Nueva contraseña",
+      "confirmPassword": "Confirmar nueva contraseña",
+      "save": "Guardar contraseña"
+    },
+    "validation": {
+      "passwordRequired": "La contraseña es requerida",
+      "passwordMin": "Mínimo 6 caracteres",
+      "repeatPasswordRequired": "Repite la contraseña",
+      "passwordsMustMatch": "Las contraseñas no coinciden"
+    },
+    "toast": {
+      "passwordUpdated": "Contraseña actualizada correctamente"
+    },
+    "loading": "Actualizando contraseña..."
+  },
+  "language": {
+    "label": "Idioma",
+    "es": "Español",
+    "en": "English"
+  },
+  "terms": {
+    "backLink": "← Volver al inicio",
+    "title": "Términos de Servicio",
+    "updated": "Última actualización: junio 2026",
+    "s1": {
+      "title": "1. Aceptación de los términos",
+      "p": "Al acceder o usar Satoshi Fighters (\"el Juego\"), aceptas quedar vinculado por estos Términos de Servicio. Si no estás de acuerdo, por favor no uses el Juego."
+    },
+    "s2": {
+      "title": "2. Descripción del servicio",
+      "p": "Satoshi Fighters es un RPG multijugador gratuito basado en navegador. Los jugadores eligen personajes, participan en combates jugador contra jugador y gestionan una economía en el juego usando Satoshi, la fracción más pequeña de un Bitcoin."
+    },
+    "s3": {
+      "title": "3. Moneda en el juego",
+      "p1a": "\"Satoshi\" en Satoshi Fighters se refiere a la unidad más pequeña de Bitcoin (1 BTC = 100.000.000 satoshis). Los jugadores ganan satoshis ganando batallas y completando actividades en el juego. Los satoshis acumulados pueden retirarse a cualquier billetera que admita la",
+      "p1b": ".",
+      "p2": "Los retiros están sujetos a requisitos de saldo mínimo y tarifas de red. Al jugar y acumular satoshis, reconoces que estás interactuando con valor real de Bitcoin y aceptas la plena responsabilidad por la seguridad de tu billetera Lightning. Satoshi Fighters no es responsable de los fondos perdidos por direcciones de billetera incorrectas o fallos de billeteras de terceros."
+    },
+    "s4": {
+      "title": "4. Responsabilidades de la cuenta",
+      "intro": "Eres responsable de:",
+      "items": [
+        "Mantener la confidencialidad de tus credenciales de acceso.",
+        "Toda la actividad que ocurra bajo tu cuenta.",
+        "Proporcionar información precisa durante el registro."
+      ]
+    },
+    "s5": {
+      "title": "5. Conducta prohibida",
+      "intro": "Aceptas no:",
+      "items": [
+        "Usar bots, scripts o herramientas de automatización para obtener una ventaja injusta.",
+        "Explotar errores o mecánicas del juego de formas no previstas por los desarrolladores.",
+        "Acosar, abusar o dañar a otros jugadores.",
+        "Intentar acceder a las cuentas de otros usuarios sin permiso.",
+        "Usar el Juego para cualquier propósito ilegal."
+      ]
+    },
+    "s6": {
+      "title": "6. Publicidad",
+      "p": "El Juego muestra anuncios a través de redes publicitarias de terceros, incluido Google AdSense. Estos anuncios nos ayudan a mantener el Juego gratuito. Al usar el Juego, consientes la visualización de dichos anuncios."
+    },
+    "s7": {
+      "title": "7. Propiedad intelectual",
+      "p": "Todo el contenido del Juego, incluidos gráficos, mecánicas de juego y texto, es propiedad de Satoshi Fighters. No puedes reproducir, distribuir o crear obras derivadas sin permiso por escrito."
+    },
+    "s8": {
+      "title": "8. Exenciones de responsabilidad",
+      "p": "El Juego se proporciona \"tal cual\" sin garantías de ningún tipo. No garantizamos disponibilidad ininterrumpida ni que el Juego esté libre de errores."
+    },
+    "s9": {
+      "title": "9. Limitación de responsabilidad",
+      "p": "En la máxima medida permitida por la ley, Satoshi Fighters no será responsable de daños indirectos, incidentales o consecuentes derivados del uso del Juego."
+    },
+    "s10": {
+      "title": "10. Terminación",
+      "p": "Nos reservamos el derecho de suspender o cancelar cuentas que violen estos Términos o que realicen actividades fraudulentas."
+    },
+    "s11": {
+      "title": "11. Cambios en los términos",
+      "p": "Podemos actualizar estos Términos de vez en cuando. El uso continuado del Juego después de que se publiquen los cambios constituye la aceptación de los Términos revisados."
+    },
+    "s12": {
+      "title": "12. Contacto",
+      "p": "Para preguntas sobre estos Términos, contáctanos en"
+    }
+  },
+  "privacy": {
+    "backLink": "← Volver al inicio",
+    "title": "Política de Privacidad",
+    "updated": "Última actualización: junio 2026",
+    "s1": {
+      "title": "1. Información que recopilamos",
+      "p": "Cuando te registras en Satoshi Fighters, recopilamos tu dirección de correo electrónico y un nombre de usuario. También recopilamos datos de juego como el nivel de tu personaje, clase, historial de batallas y saldo de moneda en el juego."
+    },
+    "s2": {
+      "title": "2. Cómo usamos tu información",
+      "intro": "Usamos la información recopilada para:",
+      "items": [
+        "Crear y gestionar tu cuenta de juego.",
+        "Operar las funciones del juego, incluidos el combate, los rankings y la economía del juego.",
+        "Enviar correos transaccionales como confirmación de correo y restablecimiento de contraseña.",
+        "Mejorar el juego y diagnosticar problemas técnicos."
+      ]
+    },
+    "s3": {
+      "title": "3. Almacenamiento y seguridad de datos",
+      "p": "Tus datos se almacenan de forma segura usando Supabase, que proporciona cifrado estándar de la industria en reposo y en tránsito. Las contraseñas nunca se almacenan en texto plano."
+    },
+    "s4": {
+      "title": "4. Servicios de terceros",
+      "intro": "Usamos los siguientes servicios de terceros:",
+      "supabaseDesc": "autenticación y alojamiento de base de datos. Consulta su",
+      "vercelDesc": "alojamiento del sitio web. Consulta su",
+      "googleDesc": "mostramos anuncios para financiar el servicio gratuito. Google puede usar cookies para mostrar anuncios basados en tus visitas previas a este u otros sitios web. Puedes desactivarlo en",
+      "privacyPolicy": "Política de Privacidad",
+      "adSettings": "Configuración de anuncios de Google"
+    },
+    "s5": {
+      "title": "5. Cookies",
+      "p": "Usamos cookies y tecnologías similares para mantener tu sesión de inicio de sesión y para mostrar anuncios relevantes a través de nuestros socios publicitarios. Puedes controlar las cookies desde la configuración de tu navegador."
+    },
+    "s6": {
+      "title": "6. Retención de datos",
+      "p": "Conservamos los datos de tu cuenta mientras esté activa. Puedes solicitar la eliminación de tu cuenta y los datos asociados contactándonos."
+    },
+    "s7": {
+      "title": "7. Privacidad de menores",
+      "p": "Satoshi Fighters no está dirigido a menores de 13 años. No recopilamos intencionalmente información personal de menores de 13 años."
+    },
+    "s8": {
+      "title": "8. Tus derechos",
+      "p": "Tienes derecho a acceder, corregir o eliminar tus datos personales. Para ejercer estos derechos, contáctanos en"
+    },
+    "s9": {
+      "title": "9. Cambios en esta política",
+      "p": "Podemos actualizar esta Política de Privacidad de vez en cuando. Los cambios se publicarán en esta página con una fecha actualizada."
+    },
+    "s10": {
+      "title": "10. Contacto",
+      "p": "Si tienes preguntas sobre esta Política de Privacidad, contáctanos en"
+    }
+  },
+  "landing": {
+    "hero": {
+      "title": "⚔️ Satoshi Fighters",
+      "subtitle": "El RPG de navegador impulsado por Bitcoin",
+      "desc": "Crea tu clase, lucha contra otros jugadores en tiempo real, gana Satoshi y escala en los rankings de este RPG multijugador gratuito.",
+      "playBtn": "⚔️ Jugar Ahora — Es Gratis",
+      "howToPlayBtn": "Cómo Jugar"
+    },
+    "stats": {
+      "registeredPlayers": "Jugadores Registrados",
+      "battlesFought": "Batallas Disputadas",
+      "characterClasses": "Clases de Personaje",
+      "freeToPlay": "Gratis para Jugar"
+    },
+    "features": {
+      "title": "¿Por qué jugar Satoshi Fighters?",
+      "pvp": {
+        "title": "Combate PvP en Tiempo Real",
+        "desc": "Desafía a otros jugadores en batallas 1v1. Tus estadísticas, clase y estrategia deciden el resultado."
+      },
+      "bitcoin": {
+        "title": "Economía Bitcoin",
+        "desc": "Gana Satoshi (la unidad más pequeña de Bitcoin) como moneda del juego. Gástalo para subir de nivel, desbloquear nuevas clases o retirarlo usando la red lightning."
+      },
+      "classes": {
+        "title": "Múltiples Clases de Personaje",
+        "desc": "Elige entre Guerrero, Paladín, Mercader, Guardián y más. Cada clase tiene bonificaciones pasivas únicas."
+      },
+      "stamina": {
+        "title": "Sistema de Aguante",
+        "desc": "Administra tu aguante sabiamente. Lucha, descansa y gana aguante extra para mantenerte en acción más tiempo."
+      },
+      "bank": {
+        "title": "Banco en el Juego",
+        "desc": "Guarda tu Satoshi de forma segura en el banco. Protege tus ganancias de la derrota."
+      },
+      "pwa": {
+        "title": "Juega en Cualquier Lugar",
+        "desc": "PWA completamente basada en navegador. Funciona en escritorio y móvil. Sin descarga, sin instalación."
+      }
+    },
+    "classes": {
+      "title": "Elige tu Clase",
+      "subtitle": "Cada clase tiene bonificaciones únicas que moldean tu estilo de combate y potencial de ganancias.",
+      "warrior": { "name": "Guerrero", "bonuses": ["+25% Ataque", "60s Temporizador Defensa"] },
+      "paladin": { "name": "Paladín", "bonuses": ["+25% Defensa", "300s Temporizador Defensa"] },
+      "merchant": { "name": "Mercader", "bonuses": ["+25% Satoshi", "60s Temporizador Defensa"] },
+      "guardian": {
+        "name": "Guardián",
+        "bonuses": ["+75% Defensa", "-50% Ataque", "1200s Temporizador Defensa"]
+      },
+      "berserker": {
+        "name": "Berserker",
+        "bonuses": ["+50% Ataque", "-50% Defensa", "60s Temporizador Defensa"]
+      },
+      "thief": {
+        "name": "Ladrón",
+        "bonuses": ["+25% Ataque", "+25% Satoshi", "-50% Defensa", "60s Temporizador Defensa"]
+      }
+    },
+    "howToPlay": {
+      "title": "Cómo Jugar",
+      "step1": {
+        "title": "Crea una Cuenta Gratis",
+        "desc": "Regístrate con tu correo en segundos. No se requiere tarjeta de crédito."
+      },
+      "step2": {
+        "title": "Elige tu Clase",
+        "desc": "Elige una clase de personaje que se adapte a tu estilo de juego. Solo puedes elegir una clase cuando creas tu cuenta. Puedes comprar nuevas clases más adelante con Satoshi ganado en el juego. Puedes cambiar entre tus clases desbloqueadas en cualquier momento. Tu clase actual no pierde sus estadísticas si cambias a otra, por lo que siempre puedes volver a ella."
+      },
+      "step3": {
+        "title": "Entra a la Arena",
+        "desc": "Desafía a otros jugadores en batallas PvP. Gana batallas para obtener Satoshi que puedes guardar en el banco para retirarlo usando la red lightning. Pierdes satoshi si otro jugador te ataca y gana, así que ten cuidado y elige tus batallas con sabiduría."
+      },
+      "step4": {
+        "title": "Sube de Nivel y Crece",
+        "desc": "Usa tu Satoshi para mejorar el ataque y la defensa de tu clase, desbloquear nuevas clases y escalar en el ranking. Cuanto más ganes batallas con tu clase, más sube de nivel."
+      }
+    },
+    "leaderboard": {
+      "title": "🏆 Mejores Jugadores",
+      "subtitle": "Los guerreros más fuertes de la arena ahora mismo.",
+      "comingSoon": "¡El ranking espera a su primer campeón! Atrévete a ocupar el primer lugar y empieza a ganar Satoshi reales.",
+      "defaultUsername": "Luchador"
+    },
+    "faq": {
+      "title": "Preguntas Frecuentes",
+      "items": [
+        {
+          "q": "¿Es Satoshi Fighters gratis?",
+          "a": "Sí, completamente gratis. Crea una cuenta y empieza a jugar de inmediato sin ningún pago requerido."
+        },
+        {
+          "q": "¿Qué es Satoshi en el juego?",
+          "a": "Satoshi es la moneda del juego, nombrada en honor a la unidad más pequeña de Bitcoin. Se gana ganando batallas y se usa para mejorar tu personaje."
+        },
+        {
+          "q": "¿Necesito saber sobre Bitcoin para jugar?",
+          "a": "No. No se requiere conocimiento de Bitcoin. Satoshi es la fracción más pequeña de un Bitcoin."
+        },
+        {
+          "q": "¿Qué es la red lightning?",
+          "a": "La red lightning es una solución de segunda capa para Bitcoin que permite transacciones rápidas y de bajo costo."
+        },
+        {
+          "q": "¿Puedo jugar en móvil?",
+          "a": "Sí. Satoshi Fighters es una Aplicación Web Progresiva (PWA) que funciona en cualquier navegador moderno, incluyendo móvil."
+        },
+        {
+          "q": "¿Cómo funciona el combate PvP?",
+          "a": "Desafías a otro jugador desde la Arena. Cada pelea te cuesta 1 ficha. El resultado lo determina el ataque de tu clase — si tu ataque es mayor que la defensa del oponente, tu probabilidad de ganar será mayor. Si ganas, robas algo de satoshi al otro jugador. ¡Ten cuidado con quién peleas, porque pueden vengarse en la página de batallas recientes!"
+        },
+        {
+          "q": "¿Qué pasa cuando pierdo una batalla?",
+          "a": "Perder una batalla no afecta tu balance de satoshi, pero ten en cuenta que los jugadores que atacaste pueden vengarse si visitan la página de batallas recientes. Si ganan, te robarán algo de satoshi. La página muestra solo las batallas de las últimas 24 horas."
+        },
+        {
+          "q": "¿Cómo obtengo más aguante?",
+          "a": "El aguante se regenera con el tiempo. También puedes ganar aguante extra viendo anuncios cortos."
+        },
+        {
+          "q": "¿Cómo obtengo más fichas?",
+          "a": "Las fichas se regeneran con el tiempo. También puedes ganar fichas extra viendo anuncios cortos."
+        },
+        {
+          "q": "¿Están seguros mis datos?",
+          "a": "Sí. Usamos cifrado y autenticación de estándar industrial proporcionados por Supabase. Nunca almacenamos contraseñas en texto plano."
+        }
+      ]
+    },
+    "cta": {
+      "title": "¿Listo para Luchar?",
+      "sub": "Crea tu cuenta gratuita en segundos. No se requiere descarga.",
+      "btn": "⚔️ Empieza a Jugar Ahora"
+    },
+    "footer": {
+      "privacy": "Política de Privacidad",
+      "terms": "Términos de Servicio",
+      "about": "Acerca de",
+      "guide": "Guía del Juego",
+      "blog": "Blog",
+      "contact": "Contacto",
+      "login": "Iniciar sesión",
+      "signup": "Registrarse",
+      "copyright": "© {year} Satoshi Fighters. Todos los derechos reservados."
+    }
+  },
+  "about": {
+    "backLink": "← Volver al inicio",
+    "title": "Acerca de Satoshi Fighters",
+    "lead": "Satoshi Fighters es un RPG multijugador gratuito basado en navegador donde la habilidad, la estrategia y Bitcoin se unen. Sin descarga, sin instalación — solo abre tu navegador y empieza a luchar.",
+    "s1": {
+      "title": "¿Qué es Satoshi Fighters?",
+      "p1": "Satoshi Fighters es un juego de rol en línea (RPG) construido alrededor del combate jugador contra jugador (PvP) y una economía real de Bitcoin. Los jugadores crean una cuenta, eligen una de seis clases de personaje únicas y desafían a otros jugadores en la Arena. Cuando ganas, obtienes Satoshi — la unidad más pequeña de Bitcoin real — que puedes usar para mejorar tu personaje o retirar directamente a tu billetera Bitcoin Lightning.",
+      "p2": "El juego está diseñado para ser accesible a todos: no se requiere conocimiento previo de Bitcoin o criptomonedas para jugar y disfrutar. En esencia, Satoshi Fighters es un RPG competitivo donde la estrategia y la selección de clase importan más que gastar dinero."
+    },
+    "s2": {
+      "title": "Nuestra Misión",
+      "p1": "Creemos que los juegos deben ser recompensados en un sentido real. Durante demasiado tiempo, los jugadores han dedicado incontables horas en juegos donde las recompensas solo existen dentro del ecosistema cerrado del juego. Satoshi Fighters cambia eso.",
+      "p2": "Nuestra misión es crear una experiencia de juego competitiva, justa y divertida donde el tiempo y la habilidad que invierten los jugadores pueda traducirse en valor real a través de Bitcoin. Estamos comprometidos a mantener el juego completamente gratuito, financiado por publicidad opcional en lugar de mecánicas de pago para ganar.",
+      "p3": "Queremos que cada jugador — independientemente de su situación económica — tenga una oportunidad justa en lo alto del ranking y de ganar Satoshi únicamente a través de la habilidad y la estrategia."
+    },
+    "s3": {
+      "title": "Bitcoin y Satoshi: Valor Real en tus Manos",
+      "p1": "Bitcoin es la primera y más establecida criptomoneda del mundo. Un Bitcoin es divisible en 100.000.000 unidades llamadas Satoshi (sats), en honor al creador seudónimo de Bitcoin, Satoshi Nakamoto. Un solo Satoshi es 0,00000001 BTC — una unidad pequeña pero real de la red monetaria más segura jamás creada.",
+      "p2": "En Satoshi Fighters, cada Satoshi que ganas en el juego representa valor real de Bitcoin. Cuando ganas batallas, recoges Satoshi de tus oponentes. Cuando acumulas suficiente, puedes retirarlos directamente a cualquier billetera Bitcoin que soporte la Red Lightning — sin intermediarios, sin demoras.",
+      "p3": "Esto no es un sistema de puntos ni un token propietario. Es Bitcoin real, funcionando en una de las redes financieras más resilientes del mundo."
+    },
+    "s4": {
+      "title": "Impulsado por la Red Lightning",
+      "p1": "La Red Lightning de Bitcoin es un protocolo de pago de segunda capa construido sobre Bitcoin. Permite transacciones instantáneas con tarifas casi nulas — lo que lo hace perfecto para un juego de ritmo rápido como Satoshi Fighters. Las transacciones tradicionales de Bitcoin pueden tardar minutos e incurrir en tarifas; las transacciones Lightning se liquidan en milisegundos.",
+      "p2": "Cuando alcanzas el umbral de retiro en Satoshi Fighters, proporcionas tu factura o dirección de la Red Lightning, y tus Satoshi se envían directamente a tu billetera. No hay ninguna autoridad central reteniendo tus fondos — la propia red Bitcoin garantiza la transferencia.",
+      "p3": "Si aún no tienes una billetera Lightning, hay varias opciones excelentes disponibles: Phoenix Wallet, Breez y Muun son opciones autocustodiales populares que son fáciles de configurar en móvil."
+    },
+    "s5": {
+      "title": "Creado por Jugadores, para Jugadores",
+      "p1": "Satoshi Fighters fue concebido y construido por un equipo de desarrollo independiente apasionado tanto por los juegos competitivos como por el potencial transformador de Bitcoin. Somos un equipo pequeño impulsado por la idea de que la próxima evolución de los videojuegos recompense a los jugadores con algo más que trofeos digitales.",
+      "p2": "El juego se desarrolla y mejora continuamente basándose en los comentarios de los jugadores. Monitoreamos la comunidad de cerca y publicamos regularmente actualizaciones de balance, nuevas funciones y expansiones de contenido. Nuestra hoja de ruta incluye nuevas clases de personaje, torneos de temporada, sistemas de gremios e integración ampliada con Bitcoin."
+    },
+    "s6": {
+      "title": "Nuestro Compromiso con los Jugadores",
+      "item1Label": "Gratis para Siempre:",
+      "item1Text": "El juego principal siempre será gratuito. Nunca introduciremos mecánicas de pago para ganar.",
+      "item2Label": "Economía Transparente:",
+      "item2Text": "Todas las ganancias de Satoshi y las reglas de retiro están claramente documentadas y aplicadas por código, no por discreción.",
+      "item3Label": "Privacidad del Jugador:",
+      "item3p1": "Solo recopilamos los datos necesarios para ejecutar el juego. Nunca vendemos tus datos personales. Consulta nuestra",
+      "item3Link": "Política de Privacidad",
+      "item3p2": "para más detalles.",
+      "item4Label": "Combate Justo:",
+      "item4Text": "Los resultados de las batallas están determinados por las estadísticas del personaje y la mecánica de clase — sin elementos aleatorios de pago para ganar.",
+      "item5Label": "Soporte Responsivo:",
+      "item5Text": "¿Preguntas o problemas? Contáctanos en"
+    },
+    "cta": {
+      "text": "¿Listo para comenzar tu aventura?",
+      "btn": "⚔️ Crear Cuenta Gratis"
+    }
+  },
+  "guide": {
+    "backLink": "← Volver al inicio",
+    "title": "⚔️ Guía Completa del Juego",
+    "lead": "Todo lo que necesitas saber para dominar la Arena, hacer crecer tu personaje y maximizar tus ganancias de Satoshi. Guarda esta página — volverás a ella.",
+    "toc": {
+      "heading": "Tabla de Contenidos",
+      "items": [
+        "Primeros Pasos",
+        "Clases de Personaje",
+        "Sistema de Combate",
+        "La Economía",
+        "El Banco",
+        "Aguante y Fichas",
+        "Consejos para Nuevos Jugadores"
+      ]
+    },
+    "s1": {
+      "title": "1. Primeros Pasos",
+      "intro": "Satoshi Fighters solo requiere una dirección de correo electrónico para comenzar — sin tarjeta de crédito, sin billetera de criptomonedas, sin descarga. Aquí está el camino del nuevo jugador:",
+      "steps": [
+        "Crea tu cuenta en la página de registro. Recibirás un correo de confirmación — haz clic en el enlace para activar tu cuenta.",
+        "Elige tu clase. Esta es una decisión permanente (aunque puedes desbloquear clases adicionales más adelante). Lee la sección de clases con cuidado antes de elegir. Tu primera clase es gratuita.",
+        "Entra a la Arena. Una vez configurada tu clase, ve a La Arena y comienza a desafiar a otros jugadores. Cada pelea PvP cuesta 1 ficha. Ganar te da Satoshi tomados directamente de la billetera de tu oponente.",
+        "Mejora tu personaje. Gasta Satoshi en la página Mi Personaje para aumentar tus estadísticas de ataque y defensa. Mejores estadísticas significan mejores tasas de victoria.",
+        "Protege tus ganancias. Deposita Satoshi en El Banco. Los Satoshi bancados no pueden ser robados en PvP — solo tu saldo de billetera está en riesgo."
+      ]
+    },
+    "s2": {
+      "title": "2. Clases de Personaje",
+      "intro": "Elegir la clase correcta es la decisión más impactante que tomarás. Cada clase aplica una bonificación pasiva permanente a las estadísticas de combate y economía de tu personaje. A continuación encontrarás un desglose detallado de las seis clases:",
+      "bestFor": "Ideal para:",
+      "warrior": {
+        "p1": "El Guerrero es el luchador ofensivo por excelencia. El bono de ataque del 25% aumenta significativamente tu probabilidad de ganar batallas PvP, especialmente contra oponentes cuya defensa es cercana a tu estadística de ataque. Los Guerreros son ideales para jugadores que inician sesión con frecuencia y quieren una clase de combate poderosa y directa.",
+        "p2": "Jugadores activos que quieren una clase ofensiva confiable y equilibrada sin grandes desventajas. El Guerrero es la elección más segura para principiantes que planean invertir en mejoras de ataque."
+      },
+      "paladin": {
+        "p1": "El Paladín es una potencia defensiva. El bono de defensa del 25% hace que tu personaje sea significativamente más difícil de vencer en combate, y el temporizador de defensa de 300 segundos te da más tiempo para responder a los ataques. Los Paladines pierden menos Satoshi ante los atacantes con el tiempo.",
+        "p2": "Jugadores que desean una acumulación de Satoshi estable y pasiva con pérdidas mínimas. Los Paladines sacrifican el poder ofensivo bruto pero sobresalen en mantener sus ganancias."
+      },
+      "merchant": {
+        "p1": "El Mercader no golpea más fuerte ni recibe menos daño — pero gana más por victoria. El bono de Satoshi del 25% se aplica a cada batalla ganada, acumulándose en muchas peleas en ganancias sustancialmente más altas que otras clases con la misma tasa de victorias.",
+        "p2": "Jugadores que disfrutan el PvP frecuente y quieren maximizar las ganancias por batalla. Combina la clase Mercader con altas mejoras de ataque para el mejor retorno de inversión."
+      },
+      "guardian": {
+        "p1": "El Guardián es el tanque defensivo definitivo. Un bono de defensa del 75% hace que los Guardianes sean casi imposibles de derrotar para la mayoría de los atacantes, y el temporizador de defensa de 20 minutos les da la ventana de seguridad más larga del juego.",
+        "p2": "Jugadores que prefieren ingresos pasivos — usando el banco y la arena de entrenamiento — en lugar de PvP agresivo. Si valoras proteger tu Satoshi por encima de todo, Guardián es tu clase."
+      },
+      "berserker": {
+        "p1": "El Berserker es la clase de mayor riesgo y mayor recompensa del juego. Un bono de ataque del 50% significa que los Berserkers atraviesan las defensas de la mayoría de los oponentes — pero la penalización de defensa del 50% significa que reciben mucho daño cuando son atacados.",
+        "p2": "Jugadores experimentados que inician sesión varias veces al día y siempre guardan después de ganar. El Berserker recompensa el juego activo y disciplinado y penaliza la inatención."
+      },
+      "thief": {
+        "p1": "El Ladrón combina los beneficios ofensivos del Guerrero con los beneficios económicos del Mercader — al costo de una grave vulnerabilidad defensiva. Un Ladrón que gana de manera consistente gana mucho más Satoshi que casi cualquier otra clase por pelea.",
+        "p2": "Jugadores que entienden la importancia del banco y siempre depositan las ganancias inmediatamente. En manos hábiles, el Ladrón es posiblemente la clase de ganancia de Satoshi más eficiente."
+      }
+    },
+    "s3": {
+      "title": "3. Sistema de Combate",
+      "intro": "Cada batalla PvP en Satoshi Fighters sigue las mismas mecánicas. Comprenderlas es esencial para elegir oponentes inteligentes y maximizar tu tasa de victorias.",
+      "h3_1": "Cómo se Calcula la Probabilidad de Victoria",
+      "p1": "El resultado de cada pelea se determina comparando tu ataque efectivo (ataque base × multiplicador de clase) contra la defensa efectiva de tu oponente. Cuanto mayor sea tu ventaja de ataque sobre su defensa, mayor será tu probabilidad de ganar.",
+      "items1": [
+        "Ataque > Defensa: Eres el favorito. Tu probabilidad de victoria escala con el tamaño de la diferencia — una relación de 2× te da una ventaja significativa.",
+        "Ataque = Defensa: La pelea es aproximadamente 50/50.",
+        "Ataque < Defensa: Tu oponente es el favorito. Aún es posible ganar, pero las probabilidades están en tu contra."
+      ],
+      "h3_2": "El Temporizador de Defensa",
+      "p2": "Después de ser atacado, entras en una ventana de seguridad durante la duración del temporizador de defensa de tu clase. Durante esta ventana, tu estadística de defensa se potencia temporalmente. Una vez que expira el temporizador, tu defensa vuelve a la normalidad.",
+      "h3_3": "Costos de Batalla",
+      "p3": "Cada pelea PvP cuesta 1 ficha. Las fichas se regeneran con el tiempo. También puedes ganar fichas extra viendo breves anuncios en la página Mi Personaje. Planifica tus peleas cuidadosamente — no gastes fichas en oponentes que es poco probable que venzas.",
+      "h3_4": "Batallas Recientes y Venganza",
+      "p4": "La página de Batallas Recientes muestra todas las batallas de las últimas 24 horas. Cualquier jugador que hayas atacado puede ver esta lista y tomar represalias. Por el contrario, puedes usar esta página para vengarte de cualquiera que te haya atacado."
+    },
+    "s4": {
+      "title": "4. La Economía",
+      "intro": "Satoshi es el alma de Satoshi Fighters. Se gana ganando batallas y se gasta en mejoras de personaje. Así funciona la economía:",
+      "items": [
+        "Ganar una batalla transfiere una porción del Satoshi de la billetera de tu oponente a la tuya. La cantidad exacta depende del saldo de tu oponente y tu bono de Satoshi de clase.",
+        "Perder una batalla no cuesta nada de tu propia billetera — pero si la persona que atacaste gana una pelea de venganza, toman de tu billetera.",
+        "Mejorar el ataque o la defensa cuesta Satoshi de tu billetera. Las mejoras son permanentes y se mantienen si cambias de clase.",
+        "Desbloquear una nueva clase cuesta Satoshi. Una vez desbloqueado, puedes cambiar libremente entre tus clases desbloqueadas.",
+        "Los retiros están disponibles una vez que alcanzas el umbral mínimo (10.000 Satoshi). Proporcionas una factura Bitcoin Lightning y recibes tus Satoshi en minutos."
+      ]
+    },
+    "s5": {
+      "title": "5. El Banco",
+      "p1": "El Banco es tu herramienta defensiva más importante. Los Satoshi almacenados en el banco no pueden ser robados por otros jugadores en combate PvP. Solo tu saldo de billetera (Satoshi no bancados) está en riesgo.",
+      "p2": "Límite del banco: Hay una cantidad máxima que puedes almacenar en el banco en cualquier momento. Mejora tu capacidad bancaria en la página Mi Personaje para proteger más Satoshi.",
+      "p3": "Mejor práctica: Después de cada sesión de batalla, deposita tus ganancias en el banco inmediatamente. El mayor error que cometen los nuevos jugadores es dejar grandes saldos de Satoshi en su billetera durante la noche. Si un Berserker o Ladrón te encuentra con 5.000 Satoshi sin bancar, perderás una porción significativa en una sola pelea.",
+      "p4": "Los retiros provienen del banco. No necesitas retirar de tu billetera — simplemente sigue acumulando en el banco hasta que alcances el umbral de retiro."
+    },
+    "s6": {
+      "title": "6. Aguante y Fichas",
+      "intro": "Satoshi Fighters usa dos sistemas de recursos para gestionar el ritmo del juego:",
+      "h3_1": "Fichas",
+      "p1": "Las fichas se usan para peleas PvP en la Arena principal. Cada pelea cuesta 1 ficha. Las fichas se regeneran automáticamente (1 ficha cada 30 minutos). También puedes restaurar fichas instantáneamente viendo un breve anuncio en la página Mi Personaje.",
+      "h3_2": "Aguante",
+      "p2": "El aguante se usa para peleas de Entrenamiento — batallas de práctica contra IA que también otorgan pequeñas cantidades de Satoshi. Cada pelea de entrenamiento cuesta 1 aguante. El aguante se regenera automáticamente (1 aguante cada 15 minutos). Ver un anuncio también restaura el aguante instantáneamente.",
+      "tip": "Consejo: Usa la arena de entrenamiento para ganar Satoshi cuando te quedas sin fichas PvP. Las peleas de entrenamiento tienen menor recompensa pero cero riesgo — no puedes perder Satoshi en el entrenamiento, solo ganar."
+    },
+    "s7": {
+      "title": "7. Consejos para Nuevos Jugadores",
+      "items": [
+        "Elige tu clase con cuidado. Tu primera clase es gratuita, pero cambiar cuesta Satoshi. Lee las seis descripciones de clase antes de comprometerte.",
+        "Siempre guarda en el banco después de luchar. Nunca dejes más Satoshi en tu billetera de lo que puedes permitirte perder. El banco es gratuito — no hay razón para no depositar después de cada sesión.",
+        "Comprueba la probabilidad de victoria antes de atacar. La Arena te muestra la probabilidad estimada contra cada oponente. No gastes fichas en peleas que probablemente perderás.",
+        "Invierte en mejoras temprano. Las mejoras de ataque y defensa tienen un efecto compuesto. Cuanto antes mejores, más peleas ganas, más Satoshi ganas, más rápido puedes mejorar de nuevo.",
+        "Observa la página de Batallas Recientes. Sabe quién te apunta. Si un jugador fuerte sigue atacándote, considera maximizar tus depósitos bancarios para minimizar pérdidas.",
+        "Usa el entrenamiento cuando se agoten las fichas. El aguante se regenera por separado de las fichas. Las peleas de entrenamiento ofrecen una forma de seguir ganando cuando te quedas sin fichas PvP.",
+        "Desbloquea una segunda clase cuando puedas permitírtelo. Cambiar de clase situacionalmente es una estrategia avanzada que requiere una gestión cuidadosa del Satoshi."
+      ]
+    },
+    "cta": {
+      "text": "¿Listo para poner en práctica este conocimiento?",
+      "btn": "⚔️ Entrar a la Arena"
+    }
+  },
+  "blog": {
+    "backLink": "← Volver al inicio",
+    "backToBlog": "← Volver al blog",
+    "readMore": "Leer artículo completo →",
+    "title": "📰 Noticias y Actualizaciones",
+    "lead": "Los últimos anuncios, guías y artículos de estrategia del equipo de Satoshi Fighters.",
+    "post1": {
+      "tag": "Anuncio",
+      "date": "Junio 2026",
+      "title": "Satoshi Fighters Ya Está Disponible — Bienvenido a la Arena",
+      "p1": "Después de meses de desarrollo y pruebas, Satoshi Fighters está oficialmente abierto al público. Estamos emocionados de dar la bienvenida a la primera oleada de luchadores a la Arena.",
+      "p2": "Satoshi Fighters es un RPG de navegador gratuito donde los jugadores eligen una clase de personaje, se enfrentan en combate PvP en tiempo real y ganan Satoshi reales de Bitcoin como recompensas. El juego se ejecuta completamente en tu navegador — sin descargas, sin tiendas de aplicaciones, sin espera.",
+      "p3": "Al lanzamiento, el juego cuenta con seis clases de personaje únicas (Guerrero, Paladín, Mercader, Guardián, Berserker y Ladrón), una Arena PvP completa, un modo de Entrenamiento para principiantes, un Banco en el juego para proteger tus ganancias y una página de Batallas Recientes.",
+      "p4": "Los retiros de Satoshi a través de la Red Lightning de Bitcoin están disponibles desde el primer día. Una vez que acumulas 10.000 Satoshi, puedes retirar directamente a cualquier billetera compatible con Lightning. Esto es Bitcoin real — no un sistema de puntos, no un token.",
+      "p5a": "Queremos agradecer a los beta testers que nos ayudaron a equilibrar las clases. El juego ya está listo para el mundo.",
+      "p5link": "Crea tu cuenta gratuita",
+      "p5b": "y únete a la lucha hoy."
+    },
+    "post2": {
+      "tag": "Estrategia",
+      "date": "Junio 2026",
+      "title": "¿Qué Clase Deberías Elegir? Un Marco de Decisión",
+      "intro": "Todo jugador nuevo hace la misma pregunta: ¿qué clase es la adecuada para mí? La Guía del Juego lista las estadísticas — este artículo te ayuda a combinar una clase con tus hábitos reales de juego, para que tu elección realmente se mantenga.",
+      "h3_1": "Empieza por tu Horario, No por las Estadísticas",
+      "p1": "Antes de mirar cualquier número, pregúntate con qué frecuencia puedes iniciar sesión realmente. Si juegas una vez al día, una clase agresiva como el Berserker te castigará — todo su poder depende de sesiones frecuentes y de guardar el Satoshi a tiempo. Si te conectas varias veces al día, tu clase puede permitirse ser más arriesgada.",
+      "p2": "Tu horario es el factor más grande que la mayoría de los jugadores ignora. Una clase 'fuerte' jugada con la frecuencia equivocada rendirá menos que una clase 'débil' jugada de forma constante. Escribe tu patrón típico de conexión antes de abrir la lista de clases.",
+      "h3_2": "Evalúa tu Tolerancia al Riesgo",
+      "p3": "Ahora piensa en cómo te sientes cuando pierdes Satoshi por un ataque. Si perder unos miles de sats arruina tu sesión, elige una clase defensiva y apóyate en el banco. Si tratas las pérdidas como el costo de un juego agresivo, una clase ofensiva tiene sentido. No hay clase 'mejor' — solo la clase que coincide con cómo manejas las pérdidas.",
+      "h3_3": "Redúcelo a Dos Opciones",
+      "p4": "Una vez que conoces tu horario y perfil de riesgo, la elección se reduce rápido: alta frecuencia más alta tolerancia apunta a Ladrón o Berserker. Baja frecuencia más baja tolerancia apunta a Paladín o Guardián. Frecuencia media y equilibrado apunta a Guerrero o Mercader. Lee solo las dos clases que se ajustan a tu perfil — la parálisis de decisión termina ahí.",
+      "h3_4": "Planea tu Segunda Clase con Anticipación",
+      "p5": "Tu primera clase es gratis, pero desbloquear nuevas cuesta Satoshi. Un error común es comprar una segunda clase por impulso. Decide ahora tu 'principal' y tu 'alterna', y desbloquea la alterna solo cuando tengas el colchón bancario para proteger sus ganancias. Cambiar de clase es barato — perder tu colchón bancario no lo es.",
+      "p6a": "¿Necesitas el desglose completo de estadísticas antes de decidir? Está en nuestra",
+      "p6link": "Guía Completa del Juego"
+    },
+    "post3": {
+      "tag": "Estrategia",
+      "date": "Junio 2026",
+      "title": "5 Errores que Cometen los Nuevos Jugadores — y el Hábito que Corrige Cada Uno",
+      "intro": "Todos cometen estos cinco errores — incluso los jugadores experimentados vuelven a caer en ellos. La Guía del Juego lista las reglas; este artículo explica por qué los jugadores las rompen, y el pequeño hábito que corrige cada uno.",
+      "h3_1": "1. Ganar y Luego Jugar con el Saldo Expuesto",
+      "p1": "El error no es perder peleas — es ganar unas pocas y luego volver a la cola con una billetera desprotegida. Cada victoria agranda el objetivo en tu espalda. La solución no es fuerza de voluntad, es una regla: después de cada pelea, deposita. Haz que guardar en el banco sea el último clic de cada sesión, no algo que recuerdas después.",
+      "h3_2": "2. Apostar con Malas Probabilidades",
+      "p2": "Atacar a un oponente más fuerte 'por el desafío' se siente heroico, pero las fichas son un presupuesto. Los jugadores que miran el porcentaje de victoria antes de cada pelea ganan más que los que confían en el instinto. La solución: si el enfrentamiento muestra menos del 50%, esa ficha es mejor guardarla para una pelea que puedas ganar.",
+      "h3_3": "3. Mejorar en Lugar de Guardar en el Banco",
+      "p3": "Los nuevos jugadores a menudo gastan cada Satoshi en mejoras en cuanto lo ganan. Las mejoras son geniales, pero una billetera completamente mejorada con un banco vacío es una invitación. La solución: establece una proporción simple — guarda una parte de cada victoria antes de mejorar. Crecer y proteger no son opuestos.",
+      "h3_4": "4. Tratar el Juego como un Maratón",
+      "p4": "El 'error' más grande no es técnico — es el agotamiento. Jugar hasta que el aguante y las fichas estén completamente vacíos cada día lleva a peleas descuidadas y cuentas abandonadas. La solución: juega en sesiones cortas y constantes. La regeneración es una característica — deja que marque tu ritmo en lugar de luchar contra ella.",
+      "h3_5": "5. No Revisar Nunca las Batallas Recientes",
+      "p5": "Ignorar la página de Batallas Recientes es como dejar la puerta de tu casa abierta y no revisar la cerradura. Es el único lugar donde verás quién te persigue, cuándo te atacan y a quién puedes contraatacar de forma rentable. La solución: hazla tu primera parada en cada inicio de sesión — 30 segundos de inteligencia ahorran horas de reconstrucción."
+    },
+    "post4": {
+      "tag": "Educación",
+      "date": "Junio 2026",
+      "title": "Red Lightning de Bitcoin: Qué Es y Por Qué Importa para Satoshi Fighters",
+      "intro": "Si eres nuevo en Bitcoin, la Red Lightning puede sonar intimidante. No lo es. Aquí está todo lo que necesitas saber para entender cómo funciona el sistema de retiros de Satoshi Fighters.",
+      "h3_1": "¿Qué es Bitcoin?",
+      "p1": "Bitcoin (BTC) es una moneda digital descentralizada — dinero que existe en una red global de computadoras, controlada por ningún gobierno, banco o empresa. Un Bitcoin actualmente vale miles de dólares. La unidad más pequeña de Bitcoin se llama Satoshi: 1 BTC = 100.000.000 Satoshi.",
+      "h3_2": "¿Qué es la Red Lightning?",
+      "p2": "La capa base de Bitcoin procesa transacciones lentamente (bloques de 10 minutos) y cobra tarifas que varían según la demanda de la red. Para transacciones pequeñas — como los Satoshi ganados en un juego — estas tarifas harían que los retiros sean impractcables.",
+      "p3": "La Red Lightning resuelve esto. Es un protocolo de segunda capa construido sobre Bitcoin que permite transacciones casi instantáneas con tarifas extremadamente bajas. Los pagos Lightning se liquidan en milisegundos, perfectos para microtransacciones en juegos.",
+      "h3_3": "¿Cómo Funciona en Satoshi Fighters?",
+      "p4": "Cuando alcanzas el umbral de retiro (10.000 Satoshi), vas a la página Mi Personaje, ingresas tu dirección o factura de billetera Bitcoin Lightning y envías la solicitud. Los Satoshi se envían directamente desde nuestro sistema a tu billetera a través de la Red Lightning. Sin cuenta bancaria. Sin KYC. Sin esperar días.",
+      "h3_4": "Obtener una Billetera Lightning",
+      "p5": "No necesitas una billetera Lightning para jugar y ganar en Satoshi Fighters — pero la necesitarás para retirar. Varias billeteras fáciles de usar están disponibles:",
+      "wallets": [
+        "Phoenix Wallet (iOS/Android) — autocustodial, gestión automática de canales, muy recomendada para principiantes.",
+        "Breez (iOS/Android) — billetera Lightning autocustodial con muchas funciones y una interfaz limpia.",
+        "Muun (iOS/Android) — billetera sin custodia que soporta tanto on-chain como Lightning.",
+        "Wallet of Satoshi (iOS/Android) — custodia (más simple de usar pero depende de un tercero), excelente para principiantes."
+      ]
+    },
+    "post5": {
+      "tag": "Estrategia",
+      "date": "Julio 2026",
+      "title": "Estrategia Avanzada de Banco: Capacidad, Momento y Economía de Retiros",
+      "intro": "La Guía del Juego explica por qué existe el banco. Este artículo lo trata como un instrumento financiero — planear tu capacidad, sincronizar los retiros y hacer que las tarifas de Lightning trabajen a tu favor en lugar de en tu contra.",
+      "h3_1": "Trata la Capacidad como una Variable Estratégica",
+      "p1": "Tu banco tiene un techo, y ese techo es una variable de estrategia, no una molestia. Cada vez que lo alcanzas, te ves forzado a una acción — gastar, retirar o quedarte expuesto. Mejorar la capacidad no es un lujo; es cómo mantienes saldos grandes seguros sin microgestión constante.",
+      "h3_2": "Sincroniza los Retiros para Reducir la Tarifa",
+      "p2": "Las tarifas de Lightning son diminutas, pero siguen siendo una fracción de tu transferencia. Retirar exactamente en el mínimo significa que la tarifa se come una parte notable de tu pago. Esperar hasta tener un saldo mayor reduce la tarifa a un error de redondeo — la misma cantidad de clics, notablemente más Satoshi en tu billetera.",
+      "p3": "Regla general: cuanto mayor es el retiro, menor es la mordida de la tarifa. Si estás cerca del mínimo, suele valer la pena completar con unas pocas peleas de entrenamiento antes de cobrar.",
+      "h3_3": "Cuida la Ventana de Exposición",
+      "p4": "Entre retirar del banco y gastar o volver a depositar, tu Satoshi está en la billetera — expuesto. Los profesionales tratan esta ventana como un temporizador: retira, mejora o gasta, deposita el resto, desconéctate. Si debes irte a mitad de la ventana, deja el resto en el banco.",
+      "h3_4": "Planifica Olas de Ataques, No Peleas Individuales",
+      "p5a": "Los atacantes no golpean una vez — cultivan billeteras debilitadas. Después de un ataque, tu temporizador de defensa te da una breve ventana segura: úsala para guardar, mejorar o ajustar. Trata cada ataque como una señal para revisar tu postura bancaria, no solo una pelea perdida. ¿Preguntas sobre el juego? Visita nuestra",
+      "p5link": "guía completa",
+      "p5b": "o contáctanos en"
+    },
+    "post6": {
+      "tag": "Educación",
+      "date": "Julio 2026",
+      "title": "¿Qué es un Satoshi? La Unidad Más Pequeña de Bitcoin, Explicada",
+      "intro": "Un Bitcoin suena caro. Un Satoshi es el bloque de construcción que hace que Bitcoin sea práctico para cantidades cotidianas — y es exactamente lo que ganas en Satoshi Fighters. Aquí está todo lo que necesitas saber.",
+      "h3_1": "Bitcoin, Explicado en 30 Segundos",
+      "p1": "Bitcoin (BTC) es la primera moneda digital descentralizada del mundo. Funciona en una red pública de computadoras, llamadas nodos, que verifican cada transacción sin necesidad de un banco o gobierno en el medio. Su oferta está limitada a 21 millones de monedas, lo que lo hace escaso por diseño.",
+      "h3_2": "¿Qué es Exactamente un Satoshi?",
+      "p2": "Un Satoshi (a menudo llamado 'sat') es la unidad más pequeña de Bitcoin. Un Bitcoin es divisible en 100.000.000 de Satoshis: 1 BTC = 100.000.000 sats. Eso significa que un Satoshi equivale a 0,00000001 BTC. Lleva el nombre de Satoshi Nakamoto, el creador seudónimo de Bitcoin.",
+      "h3_3": "Por Qué Importa la Unidad Más Pequeña",
+      "p3": "El precio de Bitcoin hace que las monedas enteras sean poco prácticas para pagos pequeños. El Satoshi es la unidad que hace que Bitcoin sea utilizable para micropagos: propinas, streaming, recompensas en juegos y transacciones cotidianas. Sin los Satoshis, Bitcoin sería demasiado grueso para usarlo en cantidades pequeñas.",
+      "h3_4": "Cómo Encaja el Satoshi en Satoshi Fighters",
+      "p4": "En Satoshi Fighters, cada batalla que ganas te hace ganar Satoshis reales que provienen de la billetera de tu oponente. Tu saldo es valor real de Bitcoin, y cuando alcanzas 10.000 sats puedes retirar a una billetera Lightning. Es el mismo Satoshi que impulsa la red de Bitcoin — sin puntos, sin tokens falsos.",
+      "h3_5": "Dónde Aprender Más",
+      "p5": "No necesitas dominar Bitcoin para jugar, pero si quieres profundizar, nuestra guía de la Red Lightning es un excelente siguiente paso."
+    },
+    "post7": {
+      "tag": "Estrategia",
+      "date": "Julio 2026",
+      "title": "Matchmaking 101: Cómo Gastar Fichas Donde Más Rinden",
+      "intro": "Ya sabes que el ataque vence a la defensa. La habilidad real es elegir qué peleas tomar. Este artículo trata sobre el matchmaking — leer la Arena como un mercado y gastar tus fichas donde más rinden.",
+      "h3_1": "Tu Presupuesto de Fichas es una Cartera",
+      "p1": "Cada ficha es capital. Gasta cinco fichas en cinco peleas de alta probabilidad y la mayoría se convertirán en Satoshi. Gástalas en peleas de baja probabilidad y se las entregas a otros jugadores. Antes de cada sesión, establece un umbral de tasa de victoria — digamos 60% — y solo entra a peleas por encima de él.",
+      "h3_2": "Lee la Clase, No Solo el Porcentaje",
+      "p2": "Dos oponentes pueden mostrar el mismo porcentaje de victoria y ser peleas completamente diferentes. Un Berserker con alta probabilidad está a punto de llevarse una gran parte de tu billetera; un Guardián con baja probabilidad podría ser una granja segura y constante. Usa el porcentaje como una pista y la clase como la historia.",
+      "h3_3": "La Venganza es una Oferta, No una Obligación",
+      "p3": "La página de Batallas Recientes te tienta a contraatacar a cualquiera que te golpeó. Pero la venganza es una pelea como cualquier otra — misma ficha, mismo riesgo. Contrataca solo cuando el enfrentamiento te favorezca y el objetivo tenga una billetera que valga la pena. Omitir la venganza no es debilidad; es gestión de capital.",
+      "h3_4": "Respeta la Racha",
+      "p4": "Una racha de derrotas suele significar que estás atacando por encima de tu categoría, no que eres 'desafortunado'. Cuando pierdas varias seguidas, baja un nivel, pelea contra oponentes más débiles, reconstruye tu banco y vuelve a subir. El impulso protege tu banco mejor que cualquier estadística.",
+      "h3_5": "Cuida Tu Propia Puerta",
+      "p5": "El matchmaking no es solo sobre a quién atacas — es sobre quién puede atacarte. Si has ganado mucho, espera un objetivo en tu espalda. Guarda tus ganancias antes de volver a la cola, y mantén tu billetera lo suficientemente ligera para que una sola derrota no borre el trabajo del día."
+    },
+    "post8": {
+      "tag": "Educación",
+      "date": "Agosto 2026",
+      "title": "Bitcoin vs. Monedas de Juego Tradicionales: Por Qué Importa el Valor Real",
+      "intro": "La mayoría de los juegos te recompensan con monedas de oro que solo existen dentro del juego. Satoshi Fighters te recompensa con Bitcoin. Aquí está el porqué de que esa diferencia sea más grande de lo que parece.",
+      "h3_1": "El Problema de las Economías Cerradas",
+      "p1": "En los juegos tradicionales, la moneda que consigues con esfuerzo vive dentro de una economía cerrada. Puedes comprar objetos, pero nunca puedes sacar valor. Cuando dejas de jugar, todo lo que ganaste desaparece efectivamente — el valor existe solo mientras los servidores existan.",
+      "h3_2": "Bitcoin es Abierto y Portable",
+      "p2": "Bitcoin es una red abierta. Los Satoshis ganados en Satoshi Fighters son los mismos Satoshis que existen en la red global de Bitcoin. Puedes mantenerlos, gastarlos o enviarlos a cualquier parte del mundo. El valor no está encerrado en un juego — es dinero real que controlas.",
+      "h3_3": "Escasez y Equidad",
+      "p3": "La oferta de Bitcoin está limitada a 21 millones de monedas, por lo que no puede ser inflada por un desarrollador de juegos que imprime más. Esa escasez le da a tus ganancias un valor transparente y predecible. Las monedas del juego, por el contrario, se crean y destruyen a discreción del desarrollador.",
+      "h3_4": "Qué Significa Esto para los Jugadores",
+      "p4": "Para los jugadores, la diferencia es simple: tu esfuerzo tiene valor duradero. Las habilidades que desarrollas, las estrategias que refinas y el tiempo que inviertes se traducen en Satoshis que realmente puedes retirar. Eso es lo que queremos decir cuando decimos 'gana Bitcoin real' — no un sistema de puntos disfrazado.",
+      "h3_5": "Para Empezar",
+      "p5": "No necesitas ningún conocimiento de Bitcoin para empezar a jugar. Crea una cuenta gratuita, elige tu clase y comienza a ganar. Cuando estés listo para retirar, una billetera Lightning como Phoenix, Breez o Muun lo hace fácil."
+    },
+    "post9": {
+      "tag": "Estrategia",
+      "date": "Agosto 2026",
+      "title": "El Tiempo es la Moneda Real: Programa tus Sesiones para el Máximo de Satoshi",
+      "intro": "Las fichas y el aguante no son solo recursos del juego — son tiempo. Este artículo trata sobre gestionar tu horario de sesiones como una economía propia, para obtener más Satoshi por minuto, no más minutos por Satoshi.",
+      "h3_1": "Pon Precio a Cada Pelea",
+      "p1": "Cada pelea tiene un costo — una ficha o una unidad de aguante — y un retorno esperado según tu tasa de victoria. Clasifica tus opciones: las peleas PvP de alta probabilidad son tu mejor retorno por ficha; las de entrenamiento son tu mejor relleno por aguante. Entra a tus combates en ese orden y exprimirás más Satoshi de los mismos recursos.",
+      "h3_2": "Programa Alrededor de los Límites",
+      "p2": "Los recursos se regeneran hasta un límite y luego se detienen. El jugador que inicia sesión cerca del tope no desperdicia nada; el que inicia sesión horas después de que todo esté lleno está quemando valor gratis. Aprende tu cadencia de regeneración y sincroniza tus sesiones — incluso un inicio de sesión de cinco minutos antes de dormir evita que nada quede ocioso.",
+      "h3_3": "Mira un Anuncio Solo Cuando Vale la Pena",
+      "p3": "Los anuncios restauran un recurso al instante, pero también te cuestan unos minutos. El intercambio solo funciona cuando usarás el recurso de inmediato. Restaurar fichas justo antes de una sesión de juego es un buen trato; restaurarlas justo antes de desconectarte es desperdicio. Mira anuncios cuando tu tiempo y el recurso estén alineados.",
+      "h3_4": "El Entrenamiento es una Red de Seguridad, No un Trabajo",
+      "p4": "Las peleas de entrenamiento son de bajo riesgo y baja recompensa — ideales para llenar huecos y probar clases. Pero si pasas la mayor parte de tu tiempo activo entrenando, estás subvalorando tus sesiones. Usa el entrenamiento para llenar el espacio entre combates de fichas, nunca para reemplazarlos.",
+      "h3_5": "La Consistencia se Acumula",
+      "p5": "Debido a que la regeneración recompensa las visitas regulares, un jugador disciplinado que se conecta varias veces al día superará a un jugador que se da un atracón una vez a la semana. Sesiones cortas, constantes y bien programadas — combinadas con el hábito de guardar en el banco del resto del sitio — son todo el juego."
+    },
+    "post10": {
+      "tag": "Educación",
+      "date": "Agosto 2026",
+      "title": "El Futuro de los Juegos de Bitcoin: Play-to-Earn y Más Allá",
+      "intro": "Los juegos de Bitcoin han evolucionado mucho en pocos años. Aquí está de dónde vino la industria, hacia dónde va y cómo encaja Satoshi Fighters en el panorama general.",
+      "h3_1": "De Objetos Virtuales a Valor Real",
+      "p1": "Durante décadas, las economías de los juegos fueron cerradas. Los jugadores pasaban cientos de horas ganando moneda que no podía salir del juego. El auge de Bitcoin cambió eso al ofrecer una capa monetaria neutral y abierta a la que cualquier juego puede conectarse.",
+      "h3_2": "La Ola Play-to-Earn y Sus Lecciones",
+      "p2": "La ola 'play-to-earn' de principios de los 2020 demostró que los jugadores quieren valor real por su tiempo — pero muchos proyectos se construyeron sobre modelos de tokens insostenibles que colapsaron. La lección: los juegos de Bitcoin duraderos no se tratan de tokens especulativos. Se trata de una jugabilidad sólida con una recompensa real y estable.",
+      "h3_3": "Por Qué Satoshi, No un Token",
+      "p3": "Satoshi Fighters usa Satoshis reales de Bitcoin en lugar de un token propietario. Eso significa que no hay precio especulativo que preocuparse, ni tokenomics que estudiar, ni riesgo de que la 'moneda' pierda valor de la noche a la mañana. Un Satoshi siempre es un Satoshi — la recompensa más honesta que un juego puede ofrecer.",
+      "h3_4": "Qué Sigue para Nosotros",
+      "p4": "Nuestra hoja de ruta incluye nuevas clases de personaje, torneos de temporada, sistemas de gremios y una integración más profunda con Lightning. Estamos construyendo hacia un juego donde la habilidad, la estrategia y el valor real crezcan juntos.",
+      "h3_5": "Únete a la Arena",
+      "p5": "La mejor manera de entender el futuro de los juegos de Bitcoin es ser parte de él. Crea tu cuenta gratuita, elige tu clase y comienza a ganar Satoshis reales hoy."
+    }
+  },
+  "contact": {
+    "backLink": "← Volver al inicio",
+    "title": "Contáctanos",
+    "lead": "Somos un equipo independiente pequeño. Leemos cada mensaje y respondemos lo antes posible.",
+    "emailTitle": "Envíanos un correo",
+    "emailDesc": "Para reportes de errores, problemas con la cuenta, consultas comerciales o cualquier pregunta sobre el juego, escríbenos a:",
+    "topicsTitle": "¿Sobre qué puedo escribir?",
+    "topics": [
+      "Reportes de errores o problemas técnicos con el juego.",
+      "Problemas con la cuenta (cuenta bloqueada, sin acceso, correo no recibido).",
+      "Solicitudes de eliminación de datos — eliminaremos tu cuenta y datos asociados.",
+      "Consultas de publicidad o asociaciones.",
+      "Comentarios generales, sugerencias o ideas para el juego."
+    ],
+    "responseTitle": "Tiempo de respuesta",
+    "responseDesc": "Nos proponemos responder en 48 horas hábiles. Los problemas técnicos o de cuenta complejos pueden tardar un poco más. Siempre confirmaremos la recepción de tu mensaje.",
+    "quickLinksTitle": "¿Buscas respuestas?",
+    "linkGuide": "Guía del juego",
+    "linkBlog": "Blog",
+    "linkPrivacy": "Política de privacidad",
+    "ctaText": "¿Listo para comenzar tu aventura?",
+    "ctaBtn": "⚔️ Crear cuenta gratis"
+  },
+  "arenaPreview": {
+    "backLink": "← Volver al inicio",
+    "title": "⚔️ Vista Previa del Arena",
+    "subtitle": "Así es el juego real. Jugadores reales, batallas reales, Bitcoin Satoshi real. Regístrate gratis y empieza a luchar hoy.",
+    "ctaBtn": "⚔️ Únete a la lucha — Es gratis",
+    "leaderboardTitle": "Mejores luchadores ahora",
+    "leaderboardDesc": "Los guerreros más poderosos en la Arena, clasificados por Satoshi total ganado.",
+    "arenaTitle": "Oponentes actuales del Arena",
+    "arenaDesc": "Estos son oponentes reales esperando en la Arena. Gana peleas para robar su Satoshi.",
+    "colName": "Nombre",
+    "colClass": "Clase",
+    "colLevel": "Nivel",
+    "colWins": "Victorias",
+    "colSatoshi": "Satoshi",
+    "colWinChance": "% Victoria",
+    "colReward": "Premio",
+    "colAction": "Acción",
+    "fightBtn": "Luchar",
+    "howTitle": "Cómo funciona",
+    "steps": [
+      {
+        "title": "Crea una cuenta gratis",
+        "desc": "Regístrate con tu correo en segundos. No se necesita tarjeta ni billetera Bitcoin para empezar."
+      },
+      {
+        "title": "Elige tu clase",
+        "desc": "Elige entre 6 clases de personaje únicas — cada una con bonificaciones distintas de ataque, defensa e ingresos."
+      },
+      {
+        "title": "Lucha y gana Bitcoin",
+        "desc": "Gana batallas PvP para obtener Satoshi. Retíralos a cualquier billetera Lightning cuando llegues a 10.000 sats."
+      }
+    ],
+    "classesTitle": "6 Clases jugables",
+    "bottomCtaTitle": "¿Listo para unirte al Arena?",
+    "bottomCtaDesc": "Crea tu cuenta gratuita en segundos. Sin descarga. Sin tarjeta de crédito."
+  }
+}

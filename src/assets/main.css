@@ -1,0 +1,32 @@
+@import "tailwindcss" important;
+
+@theme {
+  /* --- FONT_SIZE --- */
+  /* En v4 se usan variables --font-size-* */
+  --font-size-xxs: 0.68rem;
+  --font-size-xs: 0.75rem;
+
+  /* --- BREAKPOINTS (SCREENS) --- */
+  /* En v4 se usan variables --screen-* */
+  --screen-sm: 480px;
+  --screen-md: 768px;
+  --screen-lg: 976px;
+  --screen-xl: 1440px;
+
+  /* --- COLORES --- */
+  /* Se definen como variables --color-* */
+  --color-cream-replace: #1eb5e3;
+  --color-brown-replace: #854015;
+  --color-sand-replace: #d4c187;
+  --color-green-button: #328036;
+  --color-gray-text-button: #d1d5db;
+  --color-disabled-button: #d5d3cd;
+  --color-disabled-text: #7d7972;
+  --color-fight-button: #60a5fa;
+
+  /* --- BACKGROUND IMAGES --- */
+  /* Se definen como variables --background-image-* */
+  /* IMPORTANTE: Verifica que la ruta sea correcta desde donde está este archivo CSS */
+  --background-image-btc-lightning: url('./svg/btcLightning.svg');
+  --background-image-btc-lightning-mobile: url('./svg/btcLightningMobile.svg');
+}

@@ -1,0 +1,942 @@
+{
+  "supabaseErrors": {
+    "invalidCredentials": "Invalid email or password",
+    "emailNotConfirmed": "You must confirm your email before logging in",
+    "userAlreadyRegistered": "This email is already registered",
+    "passwordTooShort": "Password must be at least 6 characters",
+    "tokenExpired": "The link has expired or is invalid. Please request a new one",
+    "emailRateLimit": "Too many emails sent. Please wait before trying again",
+    "rateLimitCooldown": "For security reasons, please wait a moment before trying again",
+    "signupDisabled": "New registrations are currently disabled",
+    "samePassword": "The new password must be different from the current one",
+    "networkError": "Connection error. Please check your internet and try again"
+  },
+  "common": {
+    "email": "Email",
+    "password": "Password",
+    "repeatPassword": "Repeat Password",
+    "login": "Login",
+    "cancel": "Cancel",
+    "resend": "Resend",
+    "resendIn": "Resend in {seconds}s"
+  },
+  "statsBar": {
+    "level": "Level",
+    "class": "Class",
+    "stamina": "Stamina",
+    "tokens": "Tokens",
+    "satoshi": "Satoshi",
+    "bank": "Bank"
+  },
+  "navTabs": {
+    "theArena": "The Arena",
+    "character": "My Character",
+    "recentBattles": "Recent Battles",
+    "bank": "The Bank",
+    "settings": "Settings"
+  },
+  "login": {
+    "title": "Login to your account",
+    "emailPlaceholder": "name{'@'}company.com",
+    "rememberMe": "Remember me",
+    "forgotPassword": "Forgot password?",
+    "noAccount": "Don't have an account yet?",
+    "createAccount": "Create Account",
+    "noConfirmEmail": "Didn't receive the confirmation email?",
+    "resendEmail": "Resend email",
+    "resendModal": {
+      "title": "Resend confirmation email",
+      "description": "Enter your email and we'll send you the confirmation email again.",
+      "emailPlaceholder": "your{'@'}email.com"
+    },
+    "validation": {
+      "emailRequired": "Email is required",
+      "emailInvalid": "Must be a valid email",
+      "passwordRequired": "Password is required",
+      "passwordMin": "Minimum 6 characters"
+    },
+    "toast": {
+      "enterEmail": "Enter your email",
+      "emailResent": "Email resent, check your inbox"
+    },
+    "loading": "Logging in...",
+    "resendingEmail": "Resending email..."
+  },
+  "signup": {
+    "title": "Create an account",
+    "username": "Username",
+    "usernamePlaceholder": "Enter your username",
+    "emailPlaceholder": "Enter your email",
+    "agreedToTerms": "I agree all statements in",
+    "termsOfService": "Terms of Service",
+    "createAccount": "Create Account",
+    "alreadyHaveAccount": "Already have an account?",
+    "validation": {
+      "usernameRequired": "Username is required",
+      "usernameMin": "Minimum 3 characters",
+      "emailRequired": "Email is required",
+      "emailInvalid": "Must be a valid email",
+      "passwordRequired": "Password is required",
+      "passwordMin": "Minimum 6 characters",
+      "repeatPasswordRequired": "Repeat the password",
+      "passwordsMustMatch": "Passwords don't match"
+    },
+    "toast": {
+      "agreeToTerms": "You must agree to the terms",
+      "checkEmail": "Check your email to confirm your account"
+    },
+    "loading": "Creating account..."
+  },
+  "authCallback": {
+    "welcome": "Welcome {email}! You can now log in.",
+    "error": "Error processing the link. Please try again."
+  },
+  "restorePassword": {
+    "title": "Restore Password",
+    "forgotTitle": "Forgot your password?",
+    "description": "Enter your email and we'll send you a reset link.",
+    "sendLink": "Send reset link",
+    "loadingSendLink": "Sending email...",
+    "loadingUpdate": "Updating password...",
+    "emailSentTitle": "Check your email",
+    "emailSentDescription": "We sent a password reset link to your email. Click it to set a new password.",
+    "backToLogin": "Back to login",
+    "newPasswordTitle": "Set a new password",
+    "restore": "Restore Password",
+    "alreadyHaveAccount": "Already have an account?",
+    "validation": {
+      "emailRequired": "Email is required",
+      "emailInvalid": "Must be a valid email",
+      "passwordRequired": "Password is required",
+      "passwordMin": "Minimum 6 characters",
+      "repeatPasswordRequired": "Repeat the password",
+      "passwordsMustMatch": "Passwords don't match"
+    },
+    "toast": {
+      "passwordUpdated": "Password updated successfully"
+    }
+  },
+  "myCharacter": {
+    "title": "My Character",
+    "loadingData": "Loading data...",
+    "firstSectionDescription": "Increase your attack and defense to be able to challenge tougher players. You can withdraw your winnings once you reach 10,000 satoshi (once per day).",
+    "secondSectionDescription": "Enter your bitcoin address below to make withdrawals. If you don't have a bitcoin address, you can obtain one here.",
+    "bitcoinAddress": "Bitcoin Address",
+    "save": "Save",
+    "myStats": "My Stats",
+    "username": "Username",
+    "class": "Class",
+    "choose": "Choose",
+    "level": "Level",
+    "battlesProgress": "{current}/{total} battles to level up",
+    "stamina": "Stamina",
+    "getMoreStamina": "Get more stamina!",
+    "getMoreTokens": "Get more tokens!",
+    "upgradeAttack": "Upgrade attack!",
+    "upgradeDefense": "Upgrade defense!",
+    "tokens": "Tokens",
+    "attack": "Attack",
+    "defense": "Defense",
+    "battleStats": "Battle Stats",
+    "won": "Won",
+    "lost": "Lost",
+    "safetyTime": "Safety time",
+    "satoshi": "Satoshi",
+    "upgrade": "Upgrade",
+    "withdraw": "Withdraw",
+    "moreTokensIn": "More tokens in {minutes}m",
+    "tooltips": {
+      "stamina": "Stamina is consumed each time you fight in the training arena section. You can restore them by watching a short ad.",
+      "tokens": "Tokens are consumed each time you fight other players in the arena section. You can restore them by watching a short ad.",
+      "attack": "Attack determines your chance of winning a fight. If your attack exceeds your opponent's defense, you have the advantage — the greater the difference, the higher your probability of winning the battle.",
+      "defense": "Defense reduces your opponent's advantage in combat. The higher your defense, the harder it is for attackers to overcome you — even a strong attacker has a lower chance of winning if the gap is small."
+    }
+  },
+  "staminaAd": {
+    "success": "+1 Stamina! Keep fighting!",
+    "errors": {
+      "staminaFull": "Your stamina is already full!",
+      "cooldown": "You can only get stamina every {minutes} minutes.",
+      "prepareFailed": "Could not start the ad. Please try again.",
+      "adUnavailable": "No ads available right now. Please try again in a few minutes.",
+      "claimFailed": "Could not claim your reward. Please try again."
+    }
+  },
+  "chooseClassModal": {
+    "title": "Choose a Class",
+    "description": "Choose which class of character you would like to be. Switching classes will cost some satoshi, so decide carefully!",
+    "className": "Class Name",
+    "bonus": "Bonus",
+    "cost": "Cost",
+    "chooseClass": "Choose Class",
+    "switch": "Switch",
+    "alreadyPurchased": "Already purchased",
+    "notEnoughSatoshi": "Not enough satoshi!",
+    "free": "Free",
+    "close": "Close",
+    "warrior": "Warrior",
+    "paladin": "Paladin",
+    "merchant": "Merchant",
+    "guardian": "Guardian",
+    "berserker": "Berserker",
+    "thief": "Thief",
+    "bonusWarrior": "+25% Attack\n60s Defense Timer",
+    "bonusPaladin": "+25% Defense\n300s Defense Timer",
+    "bonusMerchant": "+25% Satoshi\n60s Defense Timer",
+    "bonusGuardian": "+75% Defense\n-50% Attack\n1200s Defense Timer",
+    "bonusBerserker": "+50% Attack\n-50% Defense\n60s Defense Timer",
+    "bonusThief": "+25% Attack\n+25% Satoshi\n-50% Defense\n60s Defense Timer"
+  },
+  "theArena": {
+    "title": "The Arena",
+    "p1-1": "Choose a player to fight below. Each fight costs 1 token, so choose your opponent carefully! If your are out of tokens, visit the ",
+    "characterPage": "character page",
+    "p1-2": " to recover your tokens. You can recover tokens once 30 minutes.",
+    "p2-1": "Also be careful of who fight you, because they can take revenge on you in the ",
+    "recentBattlesPage": "recent battles",
+    "p2-2": " page!",
+    "notEnoughtEnemies?": "Not enough enemies?",
+    "searchForMoreEnemies": "Search for more enemies",
+    "name": "Name",
+    "winChance": "Win Chance",
+    "rewardSatoshi": "Reward (Satoshi)",
+    "action": "Action",
+    "fight": "Fight",
+    "training": "Training",
+    "trainingp1-1": "You can fight any of these trainers below to earn more satoshi. Each fight costs 1 stamina, visit the ",
+    "trainingp1-2": " to recover your stamina. You can recover stamina once every 15 minutes.",
+    "trainingDummy": "Training Dummy",
+    "villageIdiot": "Village Idiot",
+    "amateurSwordman": "Amateur Swordsman",
+    "theBlackKnight": "The Black Knight"
+  },
+  "bank": {
+    "title": "The Bank",
+    "p1-1": "You can deposit your satoshi here for safekeeping. The bank will keep your satoshi safe from being stolen by other players in PVP, you can withdraw and deposit your satoshi at anytime.",
+    "bankLimit": "Bank limit:",
+    "bankAccount": "Bank account:",
+    "quickActions": "Quick actions",
+    "depositMax": "Deposit max",
+    "withdrawMax": "Withdraw max",
+    "deposit": "Deposit",
+    "withdraw": "Withdraw",
+    "amount": "Amount",
+    "validation": {
+      "amountRequired": "Amount is required",
+      "amountPositive": "Must be greater than 0",
+      "amountInteger": "Must be a whole number",
+      "depositExceedsWallet": "Exceeds your wallet balance",
+      "withdrawExceedsBank": "Exceeds your bank balance"
+    }
+  },
+  "recentBattles": {
+    "title": "Recent Battles",
+    "p1-1": "Your most recent battles are listed here. You can take revenge on any opponent that has fought you in the last 24 hours, but be careful because they can also take revenge on you! If you want to avoid being revenge, make sure to keep some of your satoshi in the bank.",
+    "yourAttacks": "Your attacks",
+    "date": "Date",
+    "name": "Name",
+    "satoshi": "Satoshi",
+    "result": "Result",
+    "attacksByOthers": "Attacks by others",
+    "action": "Action",
+    "lost": "Lost",
+    "won": "Won",
+    "fight": "Fight"
+  },
+  "settings": {
+    "title": "Settings",
+    "changePassword": "Change Password",
+    "darkMode": "Dark Mode",
+    "changePasswordModal": {
+      "title": "Change Password",
+      "description": "Enter and confirm your new password.",
+      "newPassword": "New Password",
+      "confirmPassword": "Confirm New Password",
+      "save": "Save Password"
+    },
+    "validation": {
+      "passwordRequired": "Password is required",
+      "passwordMin": "Minimum 6 characters",
+      "repeatPasswordRequired": "Repeat the password",
+      "passwordsMustMatch": "Passwords don't match"
+    },
+    "toast": {
+      "passwordUpdated": "Password updated successfully"
+    },
+    "loading": "Updating password..."
+  },
+  "language": {
+    "label": "Language",
+    "es": "Español",
+    "en": "English"
+  },
+  "terms": {
+    "backLink": "← Back to Home",
+    "title": "Terms of Service",
+    "updated": "Last updated: June 2026",
+    "s1": {
+      "title": "1. Acceptance of Terms",
+      "p": "By accessing or using Satoshi Fighters (\"the Game\"), you agree to be bound by these Terms of Service. If you do not agree, please do not use the Game."
+    },
+    "s2": {
+      "title": "2. Description of Service",
+      "p": "Satoshi Fighters is a free-to-play browser-based multiplayer RPG. Players choose characters, participate in player-versus-player combat, and manage an in-game economy using Satoshi, the smallest fraction of a Bitcoin."
+    },
+    "s3": {
+      "title": "3. In-Game Currency",
+      "p1a": "\"Satoshi\" within Satoshi Fighters refers to the smallest unit of Bitcoin (1 BTC = 100,000,000 satoshis). Players earn satoshis by winning battles and completing in-game activities. Accumulated satoshis can be withdrawn to any wallet that supports the",
+      "p1b": ".",
+      "p2": "Withdrawals are subject to minimum balance requirements and network fees. By playing and accumulating satoshis, you acknowledge that you are interacting with real Bitcoin value and accept full responsibility for the security of your Lightning wallet. Satoshi Fighters is not responsible for funds lost due to incorrect wallet addresses or third-party wallet failures."
+    },
+    "s4": {
+      "title": "4. Account Responsibilities",
+      "intro": "You are responsible for:",
+      "items": [
+        "Maintaining the confidentiality of your login credentials.",
+        "All activity that occurs under your account.",
+        "Providing accurate information during registration."
+      ]
+    },
+    "s5": {
+      "title": "5. Prohibited Conduct",
+      "intro": "You agree not to:",
+      "items": [
+        "Use bots, scripts, or automation tools to gain an unfair advantage.",
+        "Exploit bugs or game mechanics in ways not intended by the developers.",
+        "Harass, abuse, or harm other players.",
+        "Attempt to access other users' accounts without permission.",
+        "Use the Game for any unlawful purpose."
+      ]
+    },
+    "s6": {
+      "title": "6. Advertising",
+      "p": "The Game displays advertisements through third-party ad networks including Google AdSense. These ads help us keep the Game free. By using the Game, you consent to the display of such advertisements."
+    },
+    "s7": {
+      "title": "7. Intellectual Property",
+      "p": "All content in the Game, including graphics, game mechanics, and text, is the property of Satoshi Fighters. You may not reproduce, distribute, or create derivative works without written permission."
+    },
+    "s8": {
+      "title": "8. Disclaimers",
+      "p": "The Game is provided \"as is\" without warranties of any kind. We do not guarantee uninterrupted availability or that the Game will be error-free."
+    },
+    "s9": {
+      "title": "9. Limitation of Liability",
+      "p": "To the maximum extent permitted by law, Satoshi Fighters shall not be liable for any indirect, incidental, or consequential damages arising from your use of the Game."
+    },
+    "s10": {
+      "title": "10. Termination",
+      "p": "We reserve the right to suspend or terminate accounts that violate these Terms or that engage in fraudulent activity."
+    },
+    "s11": {
+      "title": "11. Changes to Terms",
+      "p": "We may update these Terms from time to time. Continued use of the Game after changes are posted constitutes acceptance of the revised Terms."
+    },
+    "s12": {
+      "title": "12. Contact",
+      "p": "For questions about these Terms, contact us at"
+    }
+  },
+  "privacy": {
+    "backLink": "← Back to Home",
+    "title": "Privacy Policy",
+    "updated": "Last updated: June 2026",
+    "s1": {
+      "title": "1. Information We Collect",
+      "p": "When you register for Satoshi Fighters, we collect your email address and a username. We also collect gameplay data such as your character level, class, battle history, and in-game currency balance."
+    },
+    "s2": {
+      "title": "2. How We Use Your Information",
+      "intro": "We use the information we collect to:",
+      "items": [
+        "Create and manage your game account.",
+        "Operate the game features including combat, rankings, and the in-game economy.",
+        "Send transactional emails such as email confirmation and password reset.",
+        "Improve the game and diagnose technical issues."
+      ]
+    },
+    "s3": {
+      "title": "3. Data Storage and Security",
+      "p": "Your data is stored securely using Supabase, which provides industry-standard encryption at rest and in transit. Passwords are never stored in plain text."
+    },
+    "s4": {
+      "title": "4. Third-Party Services",
+      "intro": "We use the following third-party services:",
+      "supabaseDesc": "authentication and database hosting. See their",
+      "vercelDesc": "website hosting. See their",
+      "googleDesc": "we display ads to support the free service. Google may use cookies to serve ads based on your prior visits to this or other websites. You can opt out via",
+      "privacyPolicy": "Privacy Policy",
+      "adSettings": "Google Ad Settings"
+    },
+    "s5": {
+      "title": "5. Cookies",
+      "p": "We use cookies and similar technologies to maintain your login session and to serve relevant advertisements through our ad partners. You can control cookies through your browser settings."
+    },
+    "s6": {
+      "title": "6. Data Retention",
+      "p": "We retain your account data for as long as your account is active. You may request deletion of your account and associated data by contacting us."
+    },
+    "s7": {
+      "title": "7. Children's Privacy",
+      "p": "Satoshi Fighters is not directed at children under 13. We do not knowingly collect personal information from children under 13."
+    },
+    "s8": {
+      "title": "8. Your Rights",
+      "p": "You have the right to access, correct, or delete your personal data. To exercise these rights, contact us at"
+    },
+    "s9": {
+      "title": "9. Changes to This Policy",
+      "p": "We may update this Privacy Policy from time to time. Changes will be posted on this page with an updated date."
+    },
+    "s10": {
+      "title": "10. Contact",
+      "p": "If you have questions about this Privacy Policy, contact us at"
+    }
+  },
+  "landing": {
+    "hero": {
+      "title": "⚔️ Satoshi Fighters",
+      "subtitle": "The Bitcoin-Powered RPG Browser Game",
+      "desc": "Build your class, battle other players in real time, earn Satoshi, and rise through the ranks in this free-to-play multiplayer RPG.",
+      "playBtn": "⚔️ Play Now — It's Free",
+      "howToPlayBtn": "How to Play"
+    },
+    "stats": {
+      "registeredPlayers": "Registered Players",
+      "battlesFought": "Battles Fought",
+      "characterClasses": "Character Classes",
+      "freeToPlay": "Free to Play"
+    },
+    "features": {
+      "title": "Why Play Satoshi Fighters?",
+      "pvp": {
+        "title": "Real-Time PvP Combat",
+        "desc": "Challenge other players to 1v1 battles. Your stats, class, and strategy decide the outcome."
+      },
+      "bitcoin": {
+        "title": "Bitcoin Economy",
+        "desc": "Earn Satoshi (the smallest unit of Bitcoin) as in-game currency. Spend it to level up, unlock new classes or payout using the lightning network."
+      },
+      "classes": {
+        "title": "Multiple Character Classes",
+        "desc": "Choose from Warrior, Paladin, Merchant, Guardian, and more. Each class has unique passive bonuses."
+      },
+      "stamina": {
+        "title": "Stamina System",
+        "desc": "Manage your stamina wisely. Fight, rest, and earn extra stamina to stay in the action longer."
+      },
+      "bank": {
+        "title": "In-Game Bank",
+        "desc": "Store your Satoshi safely in the bank. Protect your earnings from defeat."
+      },
+      "pwa": {
+        "title": "Play Anywhere",
+        "desc": "Fully browser-based PWA. Works on desktop and mobile. No download, no install."
+      }
+    },
+    "classes": {
+      "title": "Choose Your Class",
+      "subtitle": "Each class has unique bonuses that shape your combat style and earning potential.",
+      "warrior": { "name": "Warrior", "bonuses": ["+25% Attack", "60s Defense Timer"] },
+      "paladin": { "name": "Paladin", "bonuses": ["+25% Defense", "300s Defense Timer"] },
+      "merchant": { "name": "Merchant", "bonuses": ["+25% Satoshi", "60s Defense Timer"] },
+      "guardian": {
+        "name": "Guardian",
+        "bonuses": ["+75% Defense", "-50% Attack", "1200s Defense Timer"]
+      },
+      "berserker": {
+        "name": "Berserker",
+        "bonuses": ["+50% Attack", "-50% Defense", "60s Defense Timer"]
+      },
+      "thief": {
+        "name": "Thief",
+        "bonuses": ["+25% Attack", "+25% Satoshi", "-50% Defense", "60s Defense Timer"]
+      }
+    },
+    "howToPlay": {
+      "title": "How to Play",
+      "step1": {
+        "title": "Create a Free Account",
+        "desc": "Sign up with your email in seconds. No credit card required."
+      },
+      "step2": {
+        "title": "Choose Your Class",
+        "desc": "Pick a character class that matches your play style. You are allowed to choose only one class once your account is created. You can buy new classes later with Satoshi earned in-game. You can switch between your unlocked classes at any time. Your current class does not lose its stats if you switch to another class, so you can always come back to it later."
+      },
+      "step3": {
+        "title": "Enter the Arena",
+        "desc": "Challenge other players to PvP battles. Win battles to earn Satoshi that you can store in the bank to payout using the lightning network. You lose satoshi if another player attacks you and wins, so be careful and choose your battles wisely."
+      },
+      "step4": {
+        "title": "Level Up & Grow",
+        "desc": "Use your Satoshi to upgrade the attack and defense of your character class, unlock new classes, and climb the leaderboard. The more you win battles with your class, the more it levels up."
+      }
+    },
+    "leaderboard": {
+      "title": "🏆 Top Players",
+      "subtitle": "The strongest fighters in the arena right now.",
+      "comingSoon": "The leaderboard is waiting for its first champion — claim the top spot and start earning real Satoshi!",
+      "defaultUsername": "Fighter"
+    },
+    "faq": {
+      "title": "Frequently Asked Questions",
+      "items": [
+        {
+          "q": "Is Satoshi Fighters free to play?",
+          "a": "Yes, completely free. Create an account and start playing immediately with no payment required."
+        },
+        {
+          "q": "What is Satoshi in the game?",
+          "a": "Satoshi is the in-game currency, named after the smallest unit of Bitcoin. It is earned by winning battles and used to upgrade your character."
+        },
+        {
+          "q": "Do I need to know anything about Bitcoin to play?",
+          "a": "No. Bitcoin knowledge is not required. Satoshi is the smallest fraction of a Bitcoin."
+        },
+        {
+          "q": "What is lightning network?",
+          "a": "The lightning network is a second-layer solution for Bitcoin that enables fast and low-cost transactions."
+        },
+        {
+          "q": "Can I play on mobile?",
+          "a": "Yes. Satoshi Fighters is a Progressive Web App (PWA) that works on any modern browser, including mobile."
+        },
+        {
+          "q": "How does PvP combat work?",
+          "a": "You challenge another player from the Arena. Each fight costs you 1 token. The outcome is determined by the attack of your class — if your attack is higher than the opponent's defense, your chance to win will be higher. If you win, you steal some satoshi from the other player. Be careful who you fight, because they can take revenge on you in the recent battles page!"
+        },
+        {
+          "q": "What happens when I lose a battle?",
+          "a": "Losing a battle does not affect your satoshi balance, but keep in mind that the players you attacked can take revenge on you if they visit the recent battles page and challenge you. If they win, they will steal some satoshi from you. Recent battles page shows only the battles of the last 24 hours."
+        },
+        {
+          "q": "How do I earn more stamina?",
+          "a": "Stamina regenerates over time. You can also earn extra stamina by watching short ads."
+        },
+        {
+          "q": "How do I earn more tokens?",
+          "a": "Tokens regenerate over time. You can also earn extra tokens by watching short ads."
+        },
+        {
+          "q": "Is my account data safe?",
+          "a": "Yes. We use industry-standard encryption and authentication provided by Supabase. We never store passwords in plain text."
+        }
+      ]
+    },
+    "cta": {
+      "title": "Ready to Fight?",
+      "sub": "Create your free account in seconds. No download required.",
+      "btn": "⚔️ Start Playing Now"
+    },
+    "footer": {
+      "privacy": "Privacy Policy",
+      "terms": "Terms of Service",
+      "about": "About",
+      "guide": "Game Guide",
+      "blog": "Blog",
+      "contact": "Contact",
+      "login": "Login",
+      "signup": "Sign Up",
+      "copyright": "© {year} Satoshi Fighters. All rights reserved."
+    }
+  },
+  "about": {
+    "backLink": "← Back to Home",
+    "title": "About Satoshi Fighters",
+    "lead": "Satoshi Fighters is a free-to-play, browser-based multiplayer RPG where skill, strategy, and Bitcoin collide. No download, no install — just open your browser and start fighting.",
+    "s1": {
+      "title": "What Is Satoshi Fighters?",
+      "p1": "Satoshi Fighters is an online role-playing game (RPG) built around player-versus-player (PvP) combat and a real Bitcoin economy. Players create an account, choose one of six unique character classes, and challenge other players to battles in the Arena. When you win, you earn Satoshi — the smallest unit of real Bitcoin — which you can upgrade your character with or withdraw directly to your Bitcoin Lightning wallet.",
+      "p2": "The game is designed to be accessible to everyone: no prior knowledge of Bitcoin or cryptocurrency is required to play and enjoy the game. At its core, Satoshi Fighters is a competitive RPG where strategy and class selection matter more than spending money."
+    },
+    "s2": {
+      "title": "Our Mission",
+      "p1": "We believe that gaming should be rewarding in a real sense. For too long, players have spent countless hours grinding in games where the rewards exist only within the game's closed ecosystem. Satoshi Fighters changes that.",
+      "p2": "Our mission is to create a competitive, fair, and fun gaming experience where the time and skill players invest can translate into real-world value through Bitcoin. We are committed to keeping the core game completely free to play, funded by optional advertisements rather than pay-to-win mechanics.",
+      "p3": "We want every player — regardless of their financial situation — to have a fair shot at the top of the leaderboard and at earning Satoshi through skill and strategy alone."
+    },
+    "s3": {
+      "title": "Bitcoin & Satoshi: Real Value in Your Hands",
+      "p1": "Bitcoin is the world's first and most established cryptocurrency. One Bitcoin is divisible into 100,000,000 units called Satoshi (sats), named after Bitcoin's pseudonymous creator, Satoshi Nakamoto. A single Satoshi is 0.00000001 BTC — a tiny but real unit of the most secure monetary network ever created.",
+      "p2": "In Satoshi Fighters, every Satoshi you earn in-game represents real Bitcoin value. When you win battles, you collect Satoshi from your opponents. When you accumulate enough, you can withdraw them directly to any Bitcoin wallet that supports the Lightning Network — no intermediary, no delays.",
+      "p3": "This is not a points system or a proprietary token. It is real Bitcoin, running on one of the most resilient financial networks in the world."
+    },
+    "s4": {
+      "title": "Powered by the Lightning Network",
+      "p1": "The Bitcoin Lightning Network is a second-layer payment protocol built on top of Bitcoin. It enables instant, near-zero-fee transactions — making it perfect for a fast-paced game like Satoshi Fighters. Traditional Bitcoin transactions on the base layer can take minutes and incur fees; Lightning transactions settle in milliseconds.",
+      "p2": "When you reach the withdrawal threshold in Satoshi Fighters, you provide your Lightning Network invoice or address, and your Satoshi are sent directly to your wallet. There is no central authority holding your funds — the Bitcoin network itself guarantees the transfer.",
+      "p3": "If you do not have a Lightning wallet yet, several excellent options are available: Phoenix Wallet, Breez, and Muun are popular self-custodial choices that are easy to set up on mobile."
+    },
+    "s5": {
+      "title": "Built by Gamers, for Gamers",
+      "p1": "Satoshi Fighters was conceived and built by an independent development team passionate about both competitive gaming and the transformative potential of Bitcoin. We are a small team driven by the idea that the next evolution of gaming rewards players with more than just digital trophies.",
+      "p2": "The game is continuously developed and improved based on player feedback. We monitor the community closely and regularly release balance updates, new features, and content expansions. Our roadmap includes new character classes, seasonal tournaments, guild systems, and expanded Bitcoin integration."
+    },
+    "s6": {
+      "title": "Our Commitment to Players",
+      "item1Label": "Free to Play Forever:",
+      "item1Text": "The core game will always be free. We will never introduce pay-to-win mechanics.",
+      "item2Label": "Transparent Economy:",
+      "item2Text": "All Satoshi earnings and withdrawal rules are clearly documented and enforced by code, not by discretion.",
+      "item3Label": "Player Privacy:",
+      "item3p1": "We collect only the data necessary to run the game. We never sell your personal data. See our",
+      "item3Link": "Privacy Policy",
+      "item3p2": "for full details.",
+      "item4Label": "Fair Combat:",
+      "item4Text": "Battle outcomes are determined by character stats and class mechanics — no random pay-to-win elements.",
+      "item5Label": "Responsive Support:",
+      "item5Text": "Questions or issues? Reach us at"
+    },
+    "cta": {
+      "text": "Ready to start your journey?",
+      "btn": "⚔️ Create Free Account"
+    }
+  },
+  "guide": {
+    "backLink": "← Back to Home",
+    "title": "⚔️ Complete Game Guide",
+    "lead": "Everything you need to know to dominate the Arena, grow your character, and maximize your Satoshi earnings. Bookmark this page — you'll be coming back to it.",
+    "toc": {
+      "heading": "Table of Contents",
+      "items": [
+        "Getting Started",
+        "Character Classes",
+        "Combat System",
+        "The Economy",
+        "The Bank",
+        "Stamina & Tokens",
+        "Tips for New Players"
+      ]
+    },
+    "s1": {
+      "title": "1. Getting Started",
+      "intro": "Satoshi Fighters requires only an email address to get started — no credit card, no cryptocurrency wallet, no download. Here's the new player path:",
+      "steps": [
+        "Create your account at the Signup page. You'll receive a confirmation email — click the link to activate your account.",
+        "Choose your class. This is a permanent decision (though you can unlock additional classes later). Read the class section below carefully before choosing. Your first class is free.",
+        "Enter the Arena. Once your class is set, head to The Arena and start challenging other players. Each PvP fight costs 1 token. Winning earns you Satoshi taken directly from your opponent's wallet.",
+        "Upgrade your character. Spend Satoshi on the My Character page to increase your attack and defense stats. Higher stats mean better win rates.",
+        "Protect your earnings. Deposit Satoshi into The Bank. Banked Satoshi cannot be stolen in PvP — only your wallet balance is at risk."
+      ]
+    },
+    "s2": {
+      "title": "2. Character Classes",
+      "intro": "Choosing the right class is the single most impactful decision you'll make. Each class applies a permanent passive bonus to your character's combat and economy stats. Below is a detailed breakdown of all six classes:",
+      "bestFor": "Best for:",
+      "warrior": {
+        "p1": "The Warrior is the quintessential offensive fighter. The 25% attack bonus significantly increases your probability of winning PvP battles, especially against opponents whose defense is close to your attack stat. Warriors are ideal for players who log in often and want a straightforward, powerful combat class.",
+        "p2": "Active players who want a reliable, well-rounded offensive class without major drawbacks. The Warrior is the safest pick for beginners who plan to invest in attack upgrades."
+      },
+      "paladin": {
+        "p1": "The Paladin is a defensive powerhouse. The 25% defense bonus makes your character significantly harder to defeat in combat, and the 300-second (5-minute) defense timer means you have more time to respond to attacks before your safety window resets. Paladins lose fewer Satoshi to attackers over time.",
+        "p2": "Players who want steady, passive Satoshi accumulation with minimal losses. Paladins sacrifice raw offensive power but excel at holding onto their earnings."
+      },
+      "merchant": {
+        "p1": "The Merchant doesn't hit the hardest or take the least damage — but earns the most per victory. The 25% Satoshi bonus applies to every battle won, compounding over many fights into substantially higher earnings than other classes with the same win rate.",
+        "p2": "Players who enjoy frequent PvP and want to maximize profit per battle. Pair the Merchant class with high attack upgrades for the best return on investment."
+      },
+      "guardian": {
+        "p1": "The Guardian is the ultimate defensive tank. A 75% defense bonus makes Guardians nearly impossible to defeat for most attackers, and the 20-minute defense timer gives them the longest safety window in the game. The steep 50% attack penalty means Guardians rarely win offensive battles, but they rarely lose defensive ones either.",
+        "p2": "Players who prefer passive income — using the bank and the training arena — rather than aggressive PvP. If you value protecting your Satoshi above all else, Guardian is your class."
+      },
+      "berserker": {
+        "p1": "The Berserker is the highest-risk, highest-reward class in the game. A 50% attack bonus means Berserkers smash through most opponents' defenses — but the 50% defense penalty means they take heavy damage when attacked in return.",
+        "p2": "Experienced players who log in multiple times per day and always bank after winning. The Berserker rewards active, disciplined play and punishes inattention."
+      },
+      "thief": {
+        "p1": "The Thief combines the offensive benefits of the Warrior with the economic benefits of the Merchant — at the cost of severe defensive vulnerability. A Thief who wins consistently earns far more Satoshi than almost any other class per fight.",
+        "p2": "Players who understand the importance of the bank and always deposit winnings immediately. In skilled hands, the Thief is arguably the most efficient Satoshi-earning class."
+      }
+    },
+    "s3": {
+      "title": "3. Combat System",
+      "intro": "Every PvP battle in Satoshi Fighters follows the same mechanics. Understanding them is essential to choosing smart opponents and maximizing your win rate.",
+      "h3_1": "How Win Probability Is Calculated",
+      "p1": "Each fight's outcome is determined by comparing your effective attack (base attack × class multiplier) against your opponent's effective defense (base defense × class multiplier). The greater your attack advantage over their defense, the higher your probability of winning.",
+      "items1": [
+        "Attack > Defense: You are the favorite. Your win probability scales with the size of the gap — a 2× attack-to-defense ratio gives you a significant advantage.",
+        "Attack = Defense: The fight is approximately 50/50.",
+        "Attack < Defense: Your opponent is the favorite. Still possible to win, but the odds are against you."
+      ],
+      "h3_2": "The Defense Timer",
+      "p2": "After being attacked, you enter a safety window for the duration of your class's defense timer. During this window, your defense stat is temporarily boosted. Once the timer expires, your defense returns to normal.",
+      "h3_3": "Battle Costs",
+      "p3": "Each PvP fight costs 1 token. Tokens regenerate over time. You can also earn extra tokens by watching short in-game advertisements on the My Character page. Plan your fights carefully — don't spend tokens on opponents you're unlikely to beat.",
+      "h3_4": "Recent Battles & Revenge",
+      "p4": "The Recent Battles page shows all battles involving your account from the last 24 hours. Any player you attacked can see this list and retaliate. Conversely, you can use this page to take revenge on anyone who attacked you. Be strategic — attacking a strong player may invite a costly counterattack."
+    },
+    "s4": {
+      "title": "4. The Economy",
+      "intro": "Satoshi is the lifeblood of Satoshi Fighters. It is earned by winning battles and spent on character upgrades. Here is how the economy works:",
+      "items": [
+        "Winning a battle transfers a portion of your opponent's wallet Satoshi to your wallet. The exact amount depends on your opponent's balance and your class Satoshi bonus.",
+        "Losing a battle costs nothing from your own wallet — but if the person you attacked wins a revenge fight, they take from your wallet.",
+        "Upgrading attack or defense costs Satoshi from your wallet. Upgrades are permanent and carry over if you switch classes.",
+        "Unlocking a new class costs Satoshi. Once unlocked, you can switch between your unlocked classes freely.",
+        "Withdrawals are available once you reach the minimum threshold (10,000 Satoshi). You provide a Bitcoin Lightning invoice and receive your Satoshi within minutes."
+      ]
+    },
+    "s5": {
+      "title": "5. The Bank",
+      "p1": "The Bank is your most important defensive tool. Satoshi stored in the bank cannot be stolen by other players in PvP combat. Only your wallet balance (unbanked Satoshi) is at risk.",
+      "p2": "Bank limit: There is a maximum amount you can store in the bank at any time. Upgrade your bank capacity on the My Character page to protect more Satoshi.",
+      "p3": "Best practice: After every battle session, deposit your winnings into the bank immediately. The biggest mistake new players make is leaving large Satoshi balances in their wallet overnight. If a Berserker or Thief finds you with 5,000 unbanked Satoshi, you will lose a significant portion in a single fight.",
+      "p4": "Withdrawals come from the bank. You do not need to withdraw from your wallet — simply keep accumulating in the bank until you reach the withdrawal threshold."
+    },
+    "s6": {
+      "title": "6. Stamina & Tokens",
+      "intro": "Satoshi Fighters uses two resource systems to manage gameplay pace:",
+      "h3_1": "Tokens",
+      "p1": "Tokens are used for PvP fights in the main Arena. Each fight costs 1 token. Tokens regenerate automatically over time (1 token every 30 minutes up to the cap). You can also restore tokens instantly by watching a short ad on the My Character page.",
+      "h3_2": "Stamina",
+      "p2": "Stamina is used for Training fights — practice battles against AI opponents that also earn small amounts of Satoshi. Each training fight costs 1 stamina. Stamina regenerates automatically (1 stamina every 15 minutes). Watching an ad also restores stamina instantly.",
+      "tip": "Pro tip: Use the training arena to earn Satoshi when you're out of PvP tokens. Training fights are lower reward but zero risk — you can't lose Satoshi in training, only gain it."
+    },
+    "s7": {
+      "title": "7. Tips for New Players",
+      "items": [
+        "Choose your class carefully. Your first class is free, but switching costs Satoshi. Read all six class descriptions before committing.",
+        "Always bank after fighting. Never leave more Satoshi in your wallet than you can afford to lose. The bank is free to use — there's no reason not to deposit after every session.",
+        "Check the win probability before attacking. The Arena shows you the estimated win chance against each opponent. Don't burn tokens on fights you're likely to lose.",
+        "Invest in upgrades early. Attack and defense upgrades have a compounding effect. The earlier you upgrade, the more fights you win, the more Satoshi you earn, the faster you can upgrade again.",
+        "Watch the Recent Battles page. Know who is targeting you. If a strong player keeps attacking you, consider maxing your bank deposits to minimize losses.",
+        "Use training when tokens are depleted. Stamina regenerates separately from tokens. Training fights offer a way to keep earning when you're out of PvP tokens.",
+        "Unlock a second class when you can afford it. Switching classes situationally is an advanced strategy that requires careful Satoshi management."
+      ]
+    },
+    "cta": {
+      "text": "Ready to put this knowledge to use?",
+      "btn": "⚔️ Enter the Arena"
+    }
+  },
+  "blog": {
+    "backLink": "← Back to Home",
+    "backToBlog": "← Back to Blog",
+    "readMore": "Read full article →",
+    "title": "📰 News & Updates",
+    "lead": "The latest announcements, game guides, and strategy articles from the Satoshi Fighters team.",
+    "post1": {
+      "tag": "Announcement",
+      "date": "June 2026",
+      "title": "Satoshi Fighters Is Now Live — Welcome to the Arena",
+      "p1": "After months of development and testing, Satoshi Fighters is officially open to the public. We're thrilled to welcome the first wave of fighters into the Arena.",
+      "p2": "Satoshi Fighters is a free-to-play browser RPG where players choose a character class, battle each other in real-time PvP combat, and earn real Bitcoin Satoshi as rewards. The game runs entirely in your browser — no downloads, no app stores, no waiting. Just sign up and start fighting.",
+      "p3": "At launch, the game features six unique character classes (Warrior, Paladin, Merchant, Guardian, Berserker, and Thief), a full PvP Arena, a Training mode for beginners, an in-game Bank to protect your earnings, and a Recent Battles page to track your combat history and take revenge on anyone who attacked you.",
+      "p4": "Satoshi withdrawals via the Bitcoin Lightning Network are live from day one. Once you accumulate 10,000 Satoshi, you can withdraw directly to any Lightning-compatible wallet. This is real Bitcoin — not a points system, not a token. Real value earned through skill and strategy.",
+      "p5a": "We want to thank the beta testers who helped us balance the classes and iron out the early bugs. Your feedback was invaluable. The game is now ready for the world.",
+      "p5link": "Create your free account",
+      "p5b": "and join the fight today."
+    },
+    "post2": {
+      "tag": "Strategy",
+      "date": "June 2026",
+      "title": "Which Class Should You Choose? A Decision Framework",
+      "intro": "Every new player asks the same question: which class is right for me? The Game Guide lists the stats — this article helps you match a class to your real playing habits, so your choice actually sticks.",
+      "h3_1": "Start With Your Schedule, Not the Stats",
+      "p1": "Before you look at any numbers, ask how often you can really log in. If you play once a day, an aggressive class like the Berserker will punish you — its whole power relies on frequent sessions and prompt banking. If you check in several times a day, your class can afford to be riskier.",
+      "p2": "Your schedule is the single biggest factor most players ignore. A 'strong' class played at the wrong frequency will underperform a 'weak' class played consistently. Write down your typical login pattern before you open the class list.",
+      "h3_2": "Rate Your Risk Tolerance",
+      "p3": "Now think about how you feel when you lose Satoshi to an attack. If losing a few thousand sats ruins your session, pick a defensive class and lean on the bank. If you treat losses as the cost of aggressive play, an offensive class makes sense. There is no 'best' class — only the class that matches how you handle losses.",
+      "h3_3": "Narrow It Down to Two",
+      "p4": "Once you know your schedule and risk profile, the choice collapses fast: high frequency plus high tolerance points to Thief or Berserker. Low frequency plus low tolerance points to Paladin or Guardian. Mid frequency and balanced points to Warrior or Merchant. Read only the two classes that fit your profile — the decision paralysis ends there.",
+      "h3_4": "Plan Your Second Class Early",
+      "p5": "Your first class is free, but unlocking new ones costs Satoshi. A common mistake is buying a second class on impulse. Decide your 'main' and your 'alt' now, and only unlock the alt once you have the bank buffer to protect its earnings. Switching classes is cheap — losing your bank buffer isn't.",
+      "p6a": "Need the full stat breakdown before you decide? It lives in our",
+      "p6link": "Complete Game Guide"
+    },
+    "post3": {
+      "tag": "Strategy",
+      "date": "June 2026",
+      "title": "5 Mistakes New Players Make — and the Habit That Fixes Each One",
+      "intro": "Everyone makes these five mistakes — even experienced players slip back into them. The Game Guide lists the rules; this article explains why players break them, and the one small habit that fixes each one.",
+      "h3_1": "1. Winning, Then Playing Hungry",
+      "p1": "The mistake isn't losing fights — it's winning a few, then re-queueing with an unprotected wallet. Every win grows the target on your back. The fix isn't willpower, it's a rule: after every fight, deposit. Make banking the last click of every session, not something you remember later.",
+      "h3_2": "2. Gambling on Bad Odds",
+      "p2": "Attacking a stronger opponent 'for the challenge' feels heroic, but tokens are a budget. Players who glance at the win percentage before each fight consistently out-earn players who trust their gut. The fix: if the matchup shows under 50%, that token is better saved for a fight you can win.",
+      "h3_3": "3. Upgrading Instead of Banking",
+      "p3": "New players often spend every Satoshi on upgrades the moment they win it. Upgrades are great, but a fully upgraded wallet with an empty bank is an invitation. The fix: set a simple ratio — bank a portion of every win before you upgrade. Growth and protection are not opposites.",
+      "h3_4": "4. Treating the Game as a Marathon",
+      "p4": "The biggest 'mistake' isn't technical — it's burnout. Grinding until your stamina and tokens are bone dry every single day leads to sloppy fights and abandoned accounts. The fix: play in short, consistent sessions. Regeneration is a feature — let it pace you instead of fighting it.",
+      "h3_5": "5. Never Checking Recent Battles",
+      "p5": "Ignoring the Recent Battles page is like leaving your front door unlocked and never checking the lock. It's the only place you'll see who's hunting you, when they hit, and who you can profitably retaliate against. The fix: make it your first stop each login — 30 seconds of intelligence saves hours of rebuild."
+    },
+    "post4": {
+      "tag": "Education",
+      "date": "June 2026",
+      "title": "Bitcoin Lightning Network: What It Is and Why It Matters for Satoshi Fighters",
+      "intro": "If you're new to Bitcoin, the Lightning Network might sound intimidating. It's not. Here is everything you need to know to understand how Satoshi Fighters' withdrawal system works — and why it's genuinely revolutionary for gaming.",
+      "h3_1": "What Is Bitcoin?",
+      "p1": "Bitcoin (BTC) is a decentralized digital currency — money that exists on a global network of computers, controlled by no government, bank, or company. One Bitcoin is currently worth thousands of dollars. The smallest unit of Bitcoin is called a Satoshi: 1 BTC = 100,000,000 Satoshi.",
+      "h3_2": "What Is the Lightning Network?",
+      "p2": "The Bitcoin base layer processes transactions slowly (10-minute blocks) and charges fees that vary based on network demand. For small transactions — like the Satoshi amounts earned in a game — these fees would make withdrawals impractical.",
+      "p3": "The Lightning Network solves this. It is a second-layer protocol built on top of Bitcoin that enables near-instant, extremely low-fee transactions. Lightning payments settle in milliseconds, and fees are often less than 1 Satoshi. It was designed precisely for small, frequent transactions — making it a perfect fit for gaming.",
+      "h3_3": "How Does It Work in Satoshi Fighters?",
+      "p4": "When you reach the withdrawal threshold (10,000 Satoshi), you go to the My Character page, enter your Bitcoin Lightning wallet address or invoice, and submit the request. The Satoshi are sent directly from our system to your wallet over the Lightning Network. No bank account. No KYC. No waiting days for a transfer. Just real Bitcoin in your wallet, usually within seconds.",
+      "h3_4": "Getting a Lightning Wallet",
+      "p5": "You don't need a Lightning wallet to play and earn in Satoshi Fighters — but you'll need one to withdraw. Several user-friendly wallets are available:",
+      "wallets": [
+        "Phoenix Wallet (iOS/Android) — self-custodial, automatic channel management, highly recommended for beginners.",
+        "Breez (iOS/Android) — feature-rich, self-custodial Lightning wallet with a clean interface.",
+        "Muun (iOS/Android) — non-custodial wallet that supports both on-chain and Lightning.",
+        "Wallet of Satoshi (iOS/Android) — custodial (simpler to use but relies on a third party), great for beginners."
+      ]
+    },
+    "post5": {
+      "tag": "Strategy",
+      "date": "July 2026",
+      "title": "Advanced Banking Strategy: Capacity, Timing, and Withdrawal Economics",
+      "intro": "The Game Guide explains why the bank exists. This article treats it as a financial instrument — planning your capacity, timing withdrawals, and making Lightning fees work for you instead of against you.",
+      "h3_1": "Treat Capacity as a Strategy Variable",
+      "p1": "Your bank has a ceiling, and that ceiling is a strategy variable, not an annoyance. Every time you hit it, you're forced into an action — spend, withdraw, or stay exposed. Upgrading capacity isn't a luxury; it's how you keep large balances safe without constant micromanagement.",
+      "h3_2": "Time Withdrawals to Shrink the Fee Share",
+      "p2": "Lightning fees are tiny, but they're still a fraction of your transfer. Withdrawing at exactly the minimum means the fee eats a noticeable slice of your payout. Waiting until you have a larger balance drops the fee share to a rounding error — the same number of clicks, noticeably more Satoshi in your wallet.",
+      "p3": "Rule of thumb: the bigger the withdrawal, the smaller the fee's bite. If you're close to the minimum, it's usually worth topping up with a few training fights before you cash out.",
+      "h3_3": "Mind the Exposure Window",
+      "p4": "Between withdrawing from the bank and spending or re-depositing, your Satoshi sits in the wallet — exposed. Professionals treat this window as a timer: withdraw, upgrade or spend, deposit the rest, log off. If you must leave mid-window, leave the remainder in the bank.",
+      "h3_4": "Plan for Attack Waves, Not Single Fights",
+      "p5a": "Attackers don't hit once — they farm weakened wallets. After an attack, your defense timer gives you a brief safe window: use it to bank, upgrade, or adjust. Treat every attack as a signal to review your bank posture, not just a lost fight. Questions about the game? Visit our",
+      "p5link": "complete guide",
+      "p5b": "or contact us at"
+    },
+    "post6": {
+      "tag": "Education",
+      "date": "July 2026",
+      "title": "What Is a Satoshi? The Smallest Unit of Bitcoin, Explained",
+      "intro": "One Bitcoin sounds expensive. A Satoshi is the building block that makes Bitcoin practical for everyday amounts — and it's exactly what you earn in Satoshi Fighters. Here's everything you need to know.",
+      "h3_1": "Bitcoin, Explained in 30 Seconds",
+      "p1": "Bitcoin (BTC) is the world's first decentralized digital currency. It runs on a public network of computers, called nodes, that verify every transaction without needing a bank or government in the middle. Its supply is capped at 21 million coins, which makes it scarce by design.",
+      "h3_2": "What Exactly Is a Satoshi?",
+      "p2": "A Satoshi (often called a 'sat') is the smallest unit of Bitcoin. One Bitcoin is divisible into 100,000,000 Satoshis: 1 BTC = 100,000,000 sats. That means one Satoshi equals 0.00000001 BTC. It's named after Satoshi Nakamoto, the pseudonymous creator of Bitcoin.",
+      "h3_3": "Why the Smallest Unit Matters",
+      "p3": "Bitcoin's price makes whole coins impractical for small payments. The Satoshi is the unit that makes Bitcoin usable for micro-payments — tipping, streaming, in-game rewards, and everyday transactions. Without Satoshis, Bitcoin would be too coarse to use for small amounts.",
+      "h3_4": "How Satoshi Fits Into Satoshi Fighters",
+      "p4": "In Satoshi Fighters, every battle you win earns you real Satoshis that come from your opponent's wallet. Your balance is real Bitcoin value, and when you reach 10,000 sats you can withdraw to a Lightning wallet. It's the same Satoshi that powers the Bitcoin network — no points, no fake tokens.",
+      "h3_5": "Where to Learn More",
+      "p5": "You don't need to master Bitcoin to play, but if you want to go deeper, our guide to the Lightning Network is a great next step."
+    },
+    "post7": {
+      "tag": "Strategy",
+      "date": "July 2026",
+      "title": "Matchmaking 101: How to Spend Tokens Where They Earn the Most",
+      "intro": "You already know attack beats defense. The real skill is choosing which fights to take at all. This article is about matchmaking — reading the Arena like a market and spending your tokens where they earn the most.",
+      "h3_1": "Your Token Budget Is a Portfolio",
+      "p1": "Every token is capital. Spend five tokens on five high-probability fights and most of them convert into Satoshi. Spend them on long-shot fights and you hand them to other players. Before each session, set a win-rate threshold — say 60% — and only queue fights above it.",
+      "h3_2": "Read the Class, Not Just the Percentage",
+      "p2": "Two opponents can show the same win percentage and be completely different fights. A high-win-chance Berserker is about to take a big slice of your wallet; a low-win-chance Guardian might be a safe, steady farm. Use the percentage as a hint and the class as the story.",
+      "h3_3": "Revenge Is an Offer, Not a Demand",
+      "p3": "The Recent Battles page tempts you to retaliate against anyone who hit you. But revenge is a fight like any other — same token, same risk. Retaliate only when the matchup favors you and the target has a wallet worth taking. Skipping revenge isn't weakness; it's capital management.",
+      "h3_4": "Respect the Streak",
+      "p4": "A losing streak usually means you're attacking above your weight class, not that you're 'unlucky'. When you drop a few in a row, step down a tier, fight weaker opponents, rebuild your bank, and climb back. Momentum protects your bank better than any single stat.",
+      "h3_5": "Watch Your Own Door",
+      "p5": "Matchmaking isn't only about who you attack — it's about who can attack you. If you've won big, expect a target on your back. Bank your winnings before you queue again, and keep your wallet lean enough that a single loss can't erase the day's work."
+    },
+    "post8": {
+      "tag": "Education",
+      "date": "August 2026",
+      "title": "Bitcoin vs. Traditional Game Currencies: Why Real Value Matters",
+      "intro": "Most games reward you with gold coins that only exist inside the game. Satoshi Fighters rewards you with Bitcoin. Here's why that difference is bigger than it sounds.",
+      "h3_1": "The Problem With Closed Economies",
+      "p1": "In traditional games, the currency you grind for lives inside a closed economy. You can buy items, but you can never take value out. When you stop playing, everything you earned effectively disappears — the value exists only as long as the servers do.",
+      "h3_2": "Bitcoin Is Open and Portable",
+      "p2": "Bitcoin is an open network. Satoshis earned in Satoshi Fighters are the same Satoshis that exist on the global Bitcoin network. You can hold them, spend them, or send them anywhere in the world. The value isn't locked to one game — it's real money you control.",
+      "h3_3": "Scarcity and Fairness",
+      "p3": "Bitcoin's supply is capped at 21 million coins, so it can't be inflated by a game developer printing more. That scarcity gives your earnings a transparent, predictable value. In-game currencies, by contrast, are created and destroyed at the developer's discretion.",
+      "h3_4": "What This Means for Players",
+      "p4": "For players, the difference is simple: your effort has lasting value. Skills you develop, strategies you refine, and time you invest all translate into Satoshis you can actually withdraw. That's what we mean when we say 'earn real Bitcoin' — not a points system in disguise.",
+      "h3_5": "Getting Started",
+      "p5": "You don't need any Bitcoin knowledge to start playing. Create a free account, choose your class, and start earning. When you're ready to withdraw, a Lightning wallet like Phoenix, Breez, or Muun makes it easy."
+    },
+    "post9": {
+      "tag": "Strategy",
+      "date": "August 2026",
+      "title": "Time Is the Real Currency: Scheduling Your Sessions for Maximum Satoshi",
+      "intro": "Tokens and stamina aren't just game resources — they're time. This article is about running your session schedule like an economy of its own, so you get more Satoshi per minute, not more minutes per Satoshi.",
+      "h3_1": "Price Every Fight You Take",
+      "p1": "Every fight has a cost — a token or a unit of stamina — and an expected return based on your win rate. Rank your options: high-probability PvP fights are your best per-token return; training fights are your best per-stamina filler. Queue your matches in that order and you'll squeeze more Satoshi out of the same resources.",
+      "h3_2": "Schedule Around the Caps",
+      "p2": "Resources regenerate up to a cap and then stop. The player who logs in near cap time wastes nothing; the player who logs in hours after everything is full is burning free value. Learn your regen cadence and time your sessions — even a five-minute login before bed keeps nothing idling.",
+      "h3_3": "Only Watch an Ad When It Pays",
+      "p3": "Ads restore a resource instantly, but they also cost you a few minutes. The trade only works when you'll actually use the resource right away. Restoring tokens right before a play session is a good deal; restoring them right before you log off is waste. Watch ads when your time and the resource align.",
+      "h3_4": "Training Is a Safety Net, Not a Job",
+      "p4": "Training fights are low-risk and low-reward — ideal for filling gaps and testing classes. But if you're spending most of your active time in training, you're underpricing your sessions. Use training to fill the space between token matches, never to replace them.",
+      "h3_5": "Consistency Compounds",
+      "p5": "Because regeneration rewards regular visits, a disciplined player who checks in a few times a day will out-earn a player who binges once a week. Short, consistent, well-scheduled sessions — paired with the banking habit from the rest of the site — are the whole game."
+    },
+    "post10": {
+      "tag": "Education",
+      "date": "August 2026",
+      "title": "The Future of Bitcoin Gaming: Play-to-Earn and Beyond",
+      "intro": "Bitcoin gaming has evolved a lot in a few short years. Here's where the industry came from, where it's going, and how Satoshi Fighters fits into the bigger picture.",
+      "h3_1": "From Virtual Items to Real Value",
+      "p1": "For decades, game economies were closed. Players spent hundreds of hours earning currency that couldn't leave the game. The rise of Bitcoin changed that by offering a neutral, open monetary layer that any game can plug into.",
+      "h3_2": "The Play-to-Earn Wave and Its Lessons",
+      "p2": "The 'play-to-earn' wave of the early 2020s proved that players want real value from their time — but many projects built on unsustainable token models that collapsed. The lesson: durable Bitcoin gaming isn't about speculative tokens. It's about solid gameplay with a real, stable reward.",
+      "h3_3": "Why Satoshi, Not a Token",
+      "p3": "Satoshi Fighters uses actual Bitcoin Satoshis rather than a proprietary token. That means no speculative price to worry about, no tokenomics to study, and no risk that the 'currency' loses value overnight. One Satoshi is always one Satoshi — the most honest reward a game can offer.",
+      "h3_4": "What's Next for Us",
+      "p4": "Our roadmap includes new character classes, seasonal tournaments, guild systems, and deeper Lightning integration. We're building toward a game where skill, strategy, and real value all grow together.",
+      "h3_5": "Join the Arena",
+      "p5": "The best way to understand the future of Bitcoin gaming is to be part of it. Create your free account, pick your class, and start earning real Satoshis today."
+    }
+  },
+  "contact": {
+    "backLink": "← Back to Home",
+    "title": "Contact Us",
+    "lead": "We are a small independent team. We read every message and reply as fast as we can.",
+    "emailTitle": "Email Us",
+    "emailDesc": "For bug reports, account issues, business inquiries, or any question about the game, reach us at:",
+    "topicsTitle": "What Can I Write About?",
+    "topics": [
+      "Bug reports or technical issues with the game.",
+      "Account problems (locked account, lost access, email not received).",
+      "Data deletion requests — we will remove your account and associated data.",
+      "Advertising or partnership inquiries.",
+      "General feedback, suggestions, or ideas for the game."
+    ],
+    "responseTitle": "Response Time",
+    "responseDesc": "We aim to respond within 48 hours on business days. Complex account or technical issues may take a bit longer. We will always confirm receipt of your message.",
+    "quickLinksTitle": "Looking for Answers?",
+    "linkGuide": "Game Guide",
+    "linkBlog": "Blog",
+    "linkPrivacy": "Privacy Policy",
+    "ctaText": "Ready to start your adventure?",
+    "ctaBtn": "⚔️ Create Free Account"
+  },
+  "arenaPreview": {
+    "backLink": "← Back to Home",
+    "title": "⚔️ Live Arena Preview",
+    "subtitle": "This is how the real game looks. Real players, real battles, real Bitcoin Satoshi. Sign up free and start fighting today.",
+    "ctaBtn": "⚔️ Join the Fight — It's Free",
+    "leaderboardTitle": "Top Fighters Right Now",
+    "leaderboardDesc": "The most powerful warriors in the Arena, ranked by total Satoshi earned.",
+    "arenaTitle": "Current Arena Opponents",
+    "arenaDesc": "These are real-style opponents waiting in the Arena. Win fights to steal their Satoshi.",
+    "colName": "Name",
+    "colClass": "Class",
+    "colLevel": "Level",
+    "colWins": "Wins",
+    "colSatoshi": "Satoshi",
+    "colWinChance": "Win %",
+    "colReward": "Reward",
+    "colAction": "Action",
+    "fightBtn": "Fight",
+    "howTitle": "How It Works",
+    "steps": [
+      {
+        "title": "Create a Free Account",
+        "desc": "Sign up with your email in seconds. No credit card or Bitcoin wallet required to start."
+      },
+      {
+        "title": "Choose Your Class",
+        "desc": "Pick from 6 unique character classes — each with different attack, defense, and income bonuses."
+      },
+      {
+        "title": "Fight and Earn Bitcoin",
+        "desc": "Win PvP battles to earn Satoshi. Withdraw to any Lightning wallet once you reach 10,000 sats."
+      }
+    ],
+    "classesTitle": "6 Playable Classes",
+    "bottomCtaTitle": "Ready to Join the Arena?",
+    "bottomCtaDesc": "Create your free account in seconds. No download. No credit card."
+  }
+}
